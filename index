@@ -1,0 +1,1544 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kunci Jawaban & Pembahasan · Latihan Soal Fisika Zat Padat</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- KaTeX untuk rendering persamaan matematika -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <style>
+    :root {
+      --bg: #f4f7fc;
+      --ink: #0f1b33;
+      --mut: #5a6a85;
+      --line: #dbe3f0;
+      --b1: #0b3d91;
+      --b2: #1e5fd0;
+      --b3: #e8f0ff;
+      --ac: #22b8e6;
+    }
+    body {
+      font-family: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      overflow-x: hidden;
+    }
+    .header-grad {
+      background: linear-gradient(120deg, #08306f 0%, #0b3d91 45%, #1e5fd0 100%);
+    }
+    @keyframes drift {
+      from { transform: translateY(0px); }
+      to { transform: translateY(-6px); }
+    }
+    .el-drift {
+      animation: drift 2.4s ease-in-out infinite alternate;
+    }
+    .katex {
+      font-size: 1.05em;
+    }
+    /* Custom scrollbar ringan */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #e8eef8;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #b6c6e3;
+      border-radius: 99px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #8aa3cf;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-blue-200 selection:text-blue-900">
+
+  <!-- KOP HEADER AKADEMIK -->
+  <header class="header-grad text-white relative overflow-hidden shadow-md">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-7 md:py-10 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+      <div class="lg:col-span-7 z-10">
+        <div class="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-blue-100 bg-white/10 border border-white/20 px-3 py-1 rounded-full mb-3">
+          <span>Departemen Fisika · FMIPA Universitas Negeri Malang</span>
+        </div>
+        <h1 class="text-2xl sm:text-4xl md:text-[40px] font-extrabold leading-tight tracking-tight mb-3">
+          Kunci Jawaban &amp; Pembahasan:<br class="hidden sm:inline" /> Latihan Soal Fisika Zat Padat
+        </h1>
+        <p class="text-sm sm:text-base text-blue-100/90 max-w-2xl leading-relaxed">
+          Solusi lengkap 60 soal pilihan ganda konseptual dan analitik dalam tampilan gulir ke bawah. Dilengkapi penandaan opsi jawaban benar, ilustrasi grafik/diagram asli, dan uraian pembahasan sistematis per nomor.
+        </p>
+        <div class="flex flex-wrap gap-2 mt-5 text-xs sm:text-sm font-medium">
+          <span class="bg-white/15 border border-white/25 px-3 py-1 rounded-full">Bab 1: Pita Energi (1–17)</span>
+          <span class="bg-white/15 border border-white/25 px-3 py-1 rounded-full">Bab 2: Semikonduktor (18–31)</span>
+          <span class="bg-white/15 border border-white/25 px-3 py-1 rounded-full">Bab 3: Dielektrik &amp; Optik (32–44)</span>
+          <span class="bg-white/15 border border-white/25 px-3 py-1 rounded-full">Bab 4: Magnetisme (45–60)</span>
+        </div>
+      </div>
+
+      <!-- Ilustrasi SVG Diagram Pita Energi E(k) & Kisi Atom -->
+      <div class="lg:col-span-5 relative min-h-[195px] sm:min-h-[215px]" aria-hidden="true">
+        <svg viewBox="0 0 420 220" class="w-full h-full max-h-[225px] mx-auto" preserveAspectRatio="xMidYMid meet">
+          <defs>
+            <linearGradient id="gp" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#7fd6ff"/>
+              <stop offset="1" stop-color="#ffffff"/>
+            </linearGradient>
+            <radialGradient id="at" cx=".35" cy=".35" r=".7">
+              <stop offset="0" stop-color="#fff"/>
+              <stop offset="1" stop-color="#7fb4ff"/>
+            </radialGradient>
+          </defs>
+          <!-- Kisi titik atom latar belakang -->
+          <g opacity=".22" fill="#fff">
+            <g id="row">
+              <circle cx="250" cy="22" r="3"/><circle cx="280" cy="22" r="3"/><circle cx="310" cy="22" r="3"/>
+              <circle cx="340" cy="22" r="3"/><circle cx="370" cy="22" r="3"/><circle cx="400" cy="22" r="3"/>
+            </g>
+            <use href="#row" y="30"/><use href="#row" y="60"/><use href="#row" y="90"/>
+            <use href="#row" y="120"/><use href="#row" y="150"/><use href="#row" y="180"/>
+          </g>
+          <!-- Bingkai diagram pita -->
+          <rect x="24" y="14" width="256" height="190" rx="14" fill="rgba(255,255,255,.08)" stroke="rgba(255,255,255,.25)"/>
+          <line x1="46" y1="188" x2="266" y2="188" stroke="#fff" stroke-width="1.5" opacity=".85"/>
+          <line x1="155" y1="194" x2="155" y2="26" stroke="#fff" stroke-width="1.5" opacity=".85"/>
+          <text x="161" y="38" fill="#fff" font-size="12" font-weight="700">E</text>
+          <text x="256" y="182" fill="#fff" font-size="12" font-weight="700">k</text>
+          <line x1="65" y1="32" x2="65" y2="188" stroke="#fff" stroke-dasharray="3 4" opacity=".55"/>
+          <line x1="245" y1="32" x2="245" y2="188" stroke="#fff" stroke-dasharray="3 4" opacity=".55"/>
+          <text x="50" y="201" fill="#fff" font-size="11" opacity=".9">−π/a</text>
+          <text x="234" y="201" fill="#fff" font-size="11" opacity=".9">π/a</text>
+          <rect x="65" y="110" width="180" height="24" fill="#22b8e6" opacity=".25"/>
+          <text x="196" y="126" fill="#bff0ff" font-size="11" font-weight="700">celah E<tspan font-size="8" dy="3">g</tspan></text>
+          <path d="M65 134 Q100 130 125 158 Q155 184 185 158 Q210 130 245 134" fill="none" stroke="url(#gp)" stroke-width="3"/>
+          <path d="M65 110 Q95 106 120 76 Q155 42 190 76 Q215 106 245 110" fill="none" stroke="#fff" stroke-width="3"/>
+          <g class="el-drift"><circle cx="155" cy="60" r="6" fill="url(#at)"/></g>
+          <circle cx="155" cy="171" r="6" fill="none" stroke="#fff" stroke-width="2"/>
+          <text x="295" y="210" fill="#fff" font-size="11" opacity=".85">kisi kristal &amp; zona Brillouin</text>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <!-- PANEL KONTROL STICKY: FILTER BAB, PENCARIAN, & NAVIGASI NOMOR -->
+  <div class="sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b border-[#dbe3f0] shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 space-y-3">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+        <!-- Tab Filter Per Bab -->
+        <div class="flex items-center gap-1.5 overflow-x-auto pb-1 md:pb-0 no-scrollbar" role="tablist" aria-label="Filter Bab">
+          <button type="button" data-bab="all" class="bab-btn active whitespace-nowrap px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition bg-[#1e5fd0] text-white shadow-sm">
+            Semua (60)
+          </button>
+          <button type="button" data-bab="0" class="bab-btn whitespace-nowrap px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition bg-[#f4f7fc] text-[#0f1b33] hover:bg-[#e8f0ff] border border-[#dbe3f0]">
+            Bab 1: Pita Energi (1–17)
+          </button>
+          <button type="button" data-bab="1" class="bab-btn whitespace-nowrap px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition bg-[#f4f7fc] text-[#0f1b33] hover:bg-[#e8f0ff] border border-[#dbe3f0]">
+            Bab 2: Semikonduktor (18–31)
+          </button>
+          <button type="button" data-bab="2" class="bab-btn whitespace-nowrap px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition bg-[#f4f7fc] text-[#0f1b33] hover:bg-[#e8f0ff] border border-[#dbe3f0]">
+            Bab 3: Dielektrik &amp; Optik (32–44)
+          </button>
+          <button type="button" data-bab="3" class="bab-btn whitespace-nowrap px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition bg-[#f4f7fc] text-[#0f1b33] hover:bg-[#e8f0ff] border border-[#dbe3f0]">
+            Bab 4: Magnetisme (45–60)
+          </button>
+        </div>
+
+        <!-- Kotak Pencarian & Tombol Panel Nomor -->
+        <div class="flex items-center gap-2">
+          <div class="relative flex-1 md:w-64">
+            <svg class="w-4 h-4 text-[#5a6a85] absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+            </svg>
+            <input id="searchInput" type="search" placeholder="Cari soal, topik, atau rumus..."
+              class="w-full pl-9 pr-3 py-2 text-sm bg-[#fbfcff] border border-[#dbe3f0] rounded-xl focus:outline-none focus:ring-2 focus:ring-[#1e5fd0] focus:border-[#1e5fd0]" />
+          </div>
+          <button type="button" id="toggleJumpBtn"
+            class="px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-[#e8f0ff] text-[#0b3d91] hover:bg-[#d8e6ff] border border-[#c5d8ff] whitespace-nowrap transition flex items-center gap-1.5">
+            <span>Lompat Nomor</span>
+            <svg id="jumpChevron" class="w-4 h-4 transition-transform" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Panel Lompat Nomor Cepat (Collapsible) -->
+      <div id="jumpPanel" class="hidden pt-2 border-t border-[#e8eef8]">
+        <div class="flex items-center justify-between mb-2">
+          <span class="text-xs font-bold uppercase tracking-wider text-[#5a6a85]">Klik nomor untuk melompat langsung ke soal:</span>
+          <span id="visibleCountLabel" class="text-xs font-semibold text-[#1e5fd0]">Menampilkan 60 dari 60 soal</span>
+        </div>
+        <div id="jumpGrid" class="grid grid-cols-10 sm:grid-cols-15 md:grid-cols-20 gap-1.5 max-h-40 overflow-y-auto pr-1"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- KONTEN UTAMA: DAFTAR 60 SOAL + KUNCI + PEMBAHASAN -->
+  <main class="max-w-4xl mx-auto px-4 sm:px-6 py-7 space-y-6" id="questionsContainer">
+    <!-- Kartu soal akan di-render melalui JavaScript -->
+  </main>
+
+  <!-- PESAN JIKA PENCARIAN KOSONG -->
+  <div id="emptyState" class="hidden max-w-xl mx-auto my-12 px-6 py-10 bg-white border border-[#dbe3f0] rounded-2xl text-center shadow-sm">
+    <div class="w-12 h-12 rounded-full bg-[#e8f0ff] text-[#0b3d91] flex items-center justify-center mx-auto mb-3 font-extrabold text-xl">?</div>
+    <h2 class="text-lg font-bold text-[#0f1b33] mb-1">Soal tidak ditemukan</h2>
+    <p class="text-sm text-[#5a6a85] mb-4">Tidak ada soal atau pembahasan yang cocok dengan kata kunci pencarian Anda.</p>
+    <button type="button" id="resetFilterBtn" class="px-4 py-2 rounded-xl bg-[#1e5fd0] text-white text-sm font-semibold hover:bg-[#0b3d91] transition">
+      Tampilkan Semua 60 Soal
+    </button>
+  </div>
+
+  <!-- TOMBOL KEMBALI KE ATAS -->
+  <button type="button" id="scrollTopBtn" aria-label="Kembali ke atas"
+    class="fixed bottom-5 right-5 z-40 hidden items-center justify-center w-11 h-11 rounded-full bg-[#0b3d91] text-white shadow-lg hover:bg-[#1e5fd0] transition focus:outline-none focus:ring-4 focus:ring-blue-300">
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"/>
+    </svg>
+  </button>
+
+  <footer class="text-center text-xs sm:text-sm text-[#5a6a85] py-8 px-4 border-t border-[#dbe3f0] bg-white/60 mt-10">
+    Kunci Jawaban &amp; Pembahasan Latihan Soal Fisika Zat Padat · Departemen Fisika FMIPA UM
+  </footer>
+
+  <script>
+    // Nama Bab
+    const BAB = [
+      "Pita Energi dalam Padatan",
+      "Semikonduktor",
+      "Sifat Dielektrik dan Optik Padatan",
+      "Magnetisme dan Resonansi Magnetik"
+    ];
+
+    // Definisi SVG Ilustratif untuk Soal Bergambar (dari ujian-fisdat.txt & grafik pelengkap)
+    const FIG = {
+      pita3: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 545 250" class="w-full max-w-[540px] mx-auto" role="img" aria-label="Skema pita energi insulator, semikonduktor, dan logam">
+        <defs><marker id="m2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1b2a4a"/></marker></defs>
+        <line x1="16" y1="215" x2="16" y2="18" stroke="#1b2a4a" stroke-width="1.6" marker-end="url(#m2)"/>
+        <text x="24" y="30" fill="#1b2a4a" font-family="Times New Roman, serif" font-style="italic" font-size="17">E</text>
+        <rect x="50" y="30" width="120" height="50" rx="4" fill="#fff" stroke="#1b2a4a" stroke-width="1.4"/>
+        <rect x="50" y="150" width="120" height="50" rx="4" fill="#1e5fd0" stroke="#1b2a4a" stroke-width="1.4"/>
+        <rect x="215" y="30" width="120" height="65" rx="4" fill="#fff" stroke="#1b2a4a" stroke-width="1.4"/>
+        <rect x="215" y="110" width="120" height="50" rx="4" fill="#1e5fd0" stroke="#1b2a4a" stroke-width="1.4"/>
+        <rect x="380" y="25" width="120" height="30" rx="4" fill="#fff" stroke="#1b2a4a" stroke-width="1.4"/>
+        <rect x="380" y="70" width="120" height="90" rx="4" fill="#fff" stroke="#1b2a4a" stroke-width="1.4"/>
+        <path d="M380 115H500V156Q500 160 496 160H384Q380 160 380 156Z" fill="#1e5fd0" stroke="#1b2a4a" stroke-width="1.4"/>
+        <line x1="380" y1="115" x2="500" y2="115" stroke="#1b2a4a" stroke-dasharray="5 4" stroke-width="1.4"/>
+        <text x="506" y="120" fill="#1b2a4a" font-family="Times New Roman, serif" font-style="italic" font-size="15">E<tspan font-size="10" dy="4">F</tspan></text>
+        <text x="110" y="240" fill="#1b2a4a" text-anchor="middle" font-weight="700">(a)</text>
+        <text x="275" y="240" fill="#1b2a4a" text-anchor="middle" font-weight="700">(b)</text>
+        <text x="440" y="240" fill="#1b2a4a" text-anchor="middle" font-weight="700">(c)</text>
+        <rect x="380" y="175" width="14" height="14" fill="#1e5fd0"/>
+        <text x="400" y="187" fill="#1b2a4a" font-size="12">terisi</text>
+        <rect x="440" y="175" width="14" height="14" fill="#fff" stroke="#1b2a4a"/>
+        <text x="460" y="187" fill="#1b2a4a" font-size="12">kosong</text>
+      </svg>`,
+      dos: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 200" class="w-full max-w-[560px] mx-auto" role="img" aria-label="Empat grafik kerapatan keadaan g(E)">
+        <defs><marker id="m3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1b2a4a"/></marker></defs>
+        <line x1="30" y1="150" x2="148" y2="150" stroke="#1b2a4a" stroke-width="1.6" marker-end="url(#m3)"/>
+        <line x1="30" y1="150" x2="30" y2="30" stroke="#1b2a4a" stroke-width="1.6" marker-end="url(#m3)"/>
+        <path d="M30 100L135 100" fill="none" stroke="#1e5fd0" stroke-width="2.6"/>
+        <text x="140" y="168" fill="#1b2a4a" font-family="Times New Roman, serif" font-style="italic" font-size="15">E</text>
+        <text x="36" y="36" fill="#1b2a4a" font-family="Times New Roman, serif" font-style="italic" font-size="15">g(E)</text>
+        <text x="85" y="190" fill="#1b2a4a" text-anchor="middle" font-weight="700">(1)</text>
+        <line x1="165" y1="150" x2="283" y2="150" stroke="#1b2a4a" stroke-width="1.6" marker-end="url(#m3)"/>
+        <line x1="165" y1="150" x2="165" y2="30" stroke="#1b2a4a" stroke-width="1.6" marker-end="url(#m3)"/>
+        <path d="M165 150 Q180 95 270 50" fill="none" stroke="#1e5fd0" stroke-width="2.6"/>
+        <text x="275" y="168" fill="#1b2a4a" font-family="Times New Roman, serif" font-style="italic" font-size="15">E</text>
+        <text x="171" y="36" fill="#1b2a4a" font-family="Times New Roman, serif" font-style="italic" font-size="15">g(E)</text>
+        <text x="220" y="190" fill="#1b2a4a" text-anchor="middle" font-weight="700">(2)</text>
+        <line x1="300" y1="150" x2="418" y2="150" stroke="#1b2a4a" stroke-width="1.6" marker-end="url(#m3)"/>
+        <line x1="300" y1="150" x2="300" y2="30" stroke="#1b2a4a" stroke-width="1.6" marker-end="url(#m3)"/>
+        <path d="M300 150L405 50" fill="none" stroke="#1e5fd0" stroke-width="2.6"/>
+        <text x="410" y="168" fill="#1b2a4a" font-family="Times New Roman, serif" font-style="italic" font-size="15">E</text>
+        <text x="306" y="36" fill="#1b2a4a" font-family="Times New Roman, serif" font-style="italic" font-size="15">g(E)</text>
+        <text x="355" y="190" fill="#1b2a4a" text-anchor="middle" font-weight="700">(3)</text>
+        <line x1="435" y1="150" x2="553" y2="150" stroke="#1b2a4a" stroke-width="1.6" marker-end="url(#m3)"/>
+        <line x1="435" y1="150" x2="435" y2="30" stroke="#1b2a4a" stroke-width="1.6" marker-end="url(#m3)"/>
+        <path d="M439.7 46.3 Q448 112 540 128" fill="none" stroke="#1e5fd0" stroke-width="2.6"/>
+        <text x="545" y="168" fill="#1b2a4a" font-family="Times New Roman, serif" font-style="italic" font-size="15">E</text>
+        <text x="441" y="36" fill="#1b2a4a" font-family="Times New Roman, serif" font-style="italic" font-size="15">g(E)</text>
+        <text x="490" y="190" fill="#1b2a4a" text-anchor="middle" font-weight="700">(4)</text>
+      </svg>`,
+      ek: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" class="w-full max-w-[480px] mx-auto" role="img" aria-label="Diagram pita energi E(k) dengan titik P, Q, dan R">
+        <defs><marker id="m1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1b2a4a"/></marker></defs>
+        <rect x="85" y="105" width="320" height="25" fill="#22b8e6" opacity=".18"/>
+        <line x1="85" y1="14" x2="85" y2="235" stroke="#8a97ad" stroke-width="1.6" stroke-dasharray="4 4"/>
+        <line x1="405" y1="14" x2="405" y2="235" stroke="#8a97ad" stroke-width="1.6" stroke-dasharray="4 4"/>
+        <line x1="55" y1="235" x2="440" y2="235" stroke="#1b2a4a" stroke-width="1.6" marker-end="url(#m1)"/>
+        <line x1="245" y1="250" x2="245" y2="12" stroke="#1b2a4a" stroke-width="1.6" marker-end="url(#m1)"/>
+        <path d="M85 130 C130 130 185 205 245 205 C305 205 360 130 405 130" fill="none" stroke="#1e5fd0" stroke-width="2.6"/>
+        <path d="M85 105 C130 105 185 40 245 40 C305 40 360 105 405 105" fill="none" stroke="#1e5fd0" stroke-width="2.6"/>
+        <text x="300" y="123" font-size="12" fill="#0b6f91" font-weight="600">celah energi</text>
+        <text x="432" y="256" fill="#1b2a4a" font-family="Times New Roman, serif" font-style="italic" font-size="17">k</text>
+        <text x="254" y="22" fill="#1b2a4a" font-family="Times New Roman, serif" font-style="italic" font-size="17">E</text>
+        <text x="85" y="256" fill="#1b2a4a" text-anchor="middle" font-size="13">−π/a</text>
+        <text x="405" y="256" fill="#1b2a4a" text-anchor="middle" font-size="13">π/a</text>
+        <text x="245" y="256" fill="#1b2a4a" text-anchor="middle" font-size="13">0</text>
+        <circle cx="245" cy="205" r="5.5" fill="#e8a317" stroke="#fff" stroke-width="1.5"/>
+        <circle cx="325" cy="167.5" r="5.5" fill="#e8a317" stroke="#fff" stroke-width="1.5"/>
+        <circle cx="385.8" cy="132.6" r="5.5" fill="#e8a317" stroke="#fff" stroke-width="1.5"/>
+        <text x="255" y="198" fill="#1b2a4a" font-weight="700">P</text>
+        <text x="306" y="159" fill="#1b2a4a" font-weight="700">Q</text>
+        <text x="388" y="153" fill="#1b2a4a" font-weight="700">R</text>
+      </svg>`,
+      donor: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 240" class="w-full max-w-[440px] mx-auto" role="img" aria-label="Diagram tingkat energi pengotor di bawah pita konduksi">
+        <defs><marker id="m5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1b2a4a"/></marker></defs>
+        <rect x="60" y="20" width="300" height="60" fill="#dbe8ff" stroke="#1b2a4a" stroke-width="1.4"/>
+        <rect x="60" y="165" width="300" height="60" fill="#1e5fd0" stroke="#1b2a4a" stroke-width="1.4"/>
+        <text x="210" y="55" fill="#1b2a4a" text-anchor="middle" font-weight="600">pita konduksi</text>
+        <text x="210" y="200" fill="#fff" text-anchor="middle" font-weight="600">pita valensi</text>
+        <line x1="85" y1="100" x2="113" y2="100" stroke="#e8a317" stroke-width="3"/>
+        <line x1="135" y1="100" x2="163" y2="100" stroke="#e8a317" stroke-width="3"/>
+        <line x1="185" y1="100" x2="213" y2="100" stroke="#e8a317" stroke-width="3"/>
+        <line x1="235" y1="100" x2="263" y2="100" stroke="#e8a317" stroke-width="3"/>
+        <line x1="285" y1="100" x2="313" y2="100" stroke="#e8a317" stroke-width="3"/>
+        <line x1="335" y1="100" x2="363" y2="100" stroke="#e8a317" stroke-width="3"/>
+        <text x="368" y="85" fill="#1b2a4a" font-family="Times New Roman, serif" font-style="italic" font-size="17">E<tspan font-size="12" dy="4">c</tspan></text>
+        <text x="368" y="170" fill="#1b2a4a" font-family="Times New Roman, serif" font-style="italic" font-size="17">E<tspan font-size="12" dy="4">v</tspan></text>
+        <text x="368" y="105" font-family="Times New Roman, serif" font-style="italic" font-size="17" fill="#a86d00" font-weight="700">E<tspan font-size="12" dy="4">x</tspan></text>
+        <line x1="30" y1="225" x2="30" y2="14" stroke="#1b2a4a" stroke-width="1.6" marker-end="url(#m5)"/>
+        <text x="36" y="26" fill="#1b2a4a" font-family="Times New Roman, serif" font-style="italic" font-size="17">E</text>
+      </svg>`,
+      lnn: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 265" class="w-full max-w-[480px] mx-auto" role="img" aria-label="Grafik ln n terhadap 1/T pada semikonduktor tipe-n">
+        <defs><marker id="m4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1b2a4a"/></marker></defs>
+        <line x1="60" y1="225" x2="450" y2="225" stroke="#1b2a4a" stroke-width="1.6" marker-end="url(#m4)"/>
+        <line x1="60" y1="225" x2="60" y2="14" stroke="#1b2a4a" stroke-width="1.6" marker-end="url(#m4)"/>
+        <line x1="170" y1="30" x2="170" y2="225" stroke="#8a97ad" stroke-width="1.6" stroke-dasharray="4 4"/>
+        <line x1="300" y1="30" x2="300" y2="225" stroke="#8a97ad" stroke-width="1.6" stroke-dasharray="4 4"/>
+        <path d="M80 40 L160 102 Q172 111 185 111 L285 114 Q298 114 308 122 L425 200" fill="none" stroke="#1e5fd0" stroke-width="2.6"/>
+        <text x="415" y="215" fill="#1b2a4a" font-family="Times New Roman, serif" font-style="italic" font-size="16">1/T</text>
+        <text x="68" y="24" fill="#1b2a4a" font-family="Times New Roman, serif" font-style="italic" font-size="16">ln n</text>
+        <text x="115" y="180" fill="#1b2a4a" text-anchor="middle" font-weight="700" font-size="16">I</text>
+        <text x="235" y="180" fill="#1b2a4a" text-anchor="middle" font-weight="700" font-size="16">II</text>
+        <text x="360" y="120" fill="#1b2a4a" text-anchor="middle" font-weight="700" font-size="16">III</text>
+        <text x="62" y="248" fill="#1b2a4a" font-size="12">← T tinggi</text>
+        <text x="450" y="248" fill="#1b2a4a" text-anchor="end" font-size="12">T rendah →</text>
+      </svg>`,
+      abs: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 260" class="w-full max-w-[480px] mx-auto" role="img" aria-label="Koefisien serapan optik semikonduktor celah langsung A dan tak langsung B">
+        <defs><marker id="m6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1b2a4a"/></marker></defs>
+        <line x1="60" y1="225" x2="455" y2="225" stroke="#1b2a4a" stroke-width="1.6" marker-end="url(#m6)"/>
+        <line x1="60" y1="225" x2="60" y2="14" stroke="#1b2a4a" stroke-width="1.6" marker-end="url(#m6)"/>
+        <path d="M60 224 L180 224 Q195 160 430 74" fill="none" stroke="#1e5fd0" stroke-width="2.6"/>
+        <path d="M60 224 L150 224 Q280 218 440 154" fill="none" stroke="#e8a317" stroke-width="2.6"/>
+        <text x="432" y="72" font-weight="700" fill="#1e5fd0">A</text>
+        <text x="442" y="152" font-weight="700" fill="#a86d00">B</text>
+        <text x="440" y="246" fill="#1b2a4a" font-family="Times New Roman, serif" font-style="italic" font-size="17" text-anchor="end">ħω</text>
+        <text x="68" y="24" fill="#1b2a4a" font-family="Times New Roman, serif" font-style="italic" font-size="17">α</text>
+      </svg>`,
+      epsw: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 265" class="w-full max-w-[520px] mx-auto" role="img" aria-label="Dispersi konstanta dielektrik terhadap frekuensi">
+        <defs><marker id="m8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1b2a4a"/></marker></defs>
+        <line x1="60" y1="215" x2="480" y2="215" stroke="#1b2a4a" stroke-width="1.6" marker-end="url(#m8)"/>
+        <line x1="60" y1="215" x2="60" y2="14" stroke="#1b2a4a" stroke-width="1.6" marker-end="url(#m8)"/>
+        <path d="M62 50 L140 50 C160 50 165 110 190 110 L285 110 C298 110 300 88 307 88 C312 88 313 172 321 168 C326 165 329 160 338 160 L395 160 C408 160 410 146 416 146 C421 146 422 204 430 199 C436 195 440 194 450 194 L470 194" fill="none" stroke="#1e5fd0" stroke-width="2.6"/>
+        <circle cx="165" cy="32" r="11" fill="#fff" stroke="#e8a317" stroke-width="2"/>
+        <text x="165" y="37" fill="#1b2a4a" text-anchor="middle" font-weight="700" font-size="13">1</text>
+        <circle cx="305" cy="70" r="11" fill="#fff" stroke="#e8a317" stroke-width="2"/>
+        <text x="305" y="75" fill="#1b2a4a" text-anchor="middle" font-weight="700" font-size="13">2</text>
+        <circle cx="416" cy="128" r="11" fill="#fff" stroke="#e8a317" stroke-width="2"/>
+        <text x="416" y="133" fill="#1b2a4a" text-anchor="middle" font-weight="700" font-size="13">3</text>
+        <text x="165" y="236" fill="#1b2a4a" text-anchor="middle" font-size="12">gel. mikro</text>
+        <text x="305" y="236" fill="#1b2a4a" text-anchor="middle" font-size="12">inframerah</text>
+        <text x="416" y="236" fill="#1b2a4a" text-anchor="middle" font-size="12">ultraviolet</text>
+        <text x="478" y="256" fill="#1b2a4a" font-family="Times New Roman, serif" font-style="italic" font-size="16" text-anchor="end">log ω</text>
+        <text x="68" y="24" fill="#1b2a4a" font-family="Times New Roman, serif" font-style="italic" font-size="17">ε′</text>
+      </svg>`,
+      peloop: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" class="w-full max-w-[420px] mx-auto" role="img" aria-label="Kurva histeresis P-E bahan feroelektrik">
+        <defs><marker id="m7" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1b2a4a"/></marker></defs>
+        <line x1="30" y1="150" x2="395" y2="150" stroke="#1b2a4a" stroke-width="1.6" marker-end="url(#m7)"/>
+        <line x1="210" y1="285" x2="210" y2="15" stroke="#1b2a4a" stroke-width="1.6" marker-end="url(#m7)"/>
+        <path d="M55 249.5 C135 248 150 150 175 100 C195 60 220 52 365 50" fill="none" stroke="#1e5fd0" stroke-width="2.6"/>
+        <path d="M55 250 C200 248 225 240 245 200 C270 150 285 52 365 50.5" fill="none" stroke="#1e5fd0" stroke-width="2.6"/>
+        <circle cx="360" cy="50" r="5.5" fill="#e8a317" stroke="#fff" stroke-width="1.5"/>
+        <circle cx="210" cy="60.9" r="5.5" fill="#e8a317" stroke="#fff" stroke-width="1.5"/>
+        <circle cx="160" cy="150" r="5.5" fill="#e8a317" stroke="#fff" stroke-width="1.5"/>
+        <text x="366" y="40" fill="#1b2a4a" font-weight="700">a</text>
+        <text x="198" y="54.9" fill="#1b2a4a" font-weight="700" text-anchor="end">b</text>
+        <text x="152" y="170" fill="#1b2a4a" font-weight="700" text-anchor="end">c</text>
+        <text x="390" y="170" fill="#1b2a4a" font-family="Times New Roman, serif" font-style="italic" font-size="17" text-anchor="end">E</text>
+        <text x="220" y="28" fill="#1b2a4a" font-family="Times New Roman, serif" font-style="italic" font-size="17">P</text>
+      </svg>`,
+      epsT: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 265" class="w-full max-w-[440px] mx-auto" role="img" aria-label="Konstanta dielektrik terhadap suhu pada transisi feroelektrik-paraelektrik">
+        <defs><marker id="m9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1b2a4a"/></marker></defs>
+        <line x1="60" y1="225" x2="425" y2="225" stroke="#1b2a4a" stroke-width="1.6" marker-end="url(#m9)"/>
+        <line x1="60" y1="225" x2="60" y2="14" stroke="#1b2a4a" stroke-width="1.6" marker-end="url(#m9)"/>
+        <line x1="200" y1="40" x2="200" y2="225" stroke="#8a97ad" stroke-width="1.6" stroke-dasharray="4 4"/>
+        <path d="M70 190 Q175 180 200 37 Q225 185 410 204.7" fill="none" stroke="#1e5fd0" stroke-width="2.6"/>
+        <text x="200" y="246" fill="#1b2a4a" font-family="Times New Roman, serif" font-style="italic" font-size="17" text-anchor="middle">T<tspan font-size="12" dy="4">C</tspan></text>
+        <text x="420" y="246" fill="#1b2a4a" font-family="Times New Roman, serif" font-style="italic" font-size="17" text-anchor="end">T</text>
+        <text x="68" y="24" fill="#1b2a4a" font-family="Times New Roman, serif" font-style="italic" font-size="17">ε<tspan font-size="12" dy="4">r</tspan></text>
+        <text x="305" y="90" font-size="12" text-anchor="middle" fill="#5a6a85" font-weight="600">feroelektrik ←  → paraelektrik</text>
+      </svg>`,
+      spins: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 570 172" class="w-full max-w-[560px] mx-auto" role="img" aria-label="Susunan momen magnetik feromagnetik, antiferomagnetik, ferimagnetik, dan paramagnetik">
+        <defs><marker id="m11b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1e5fd0"/></marker></defs>
+        <rect x="20" y="18" width="122" height="122" rx="10" fill="#f6f9ff" stroke="#dbe8ff"/>
+        <line x1="42" y1="70" x2="42" y2="30" stroke="#1e5fd0" stroke-width="3" marker-end="url(#m11b)"/>
+        <line x1="68" y1="70" x2="68" y2="30" stroke="#1e5fd0" stroke-width="3" marker-end="url(#m11b)"/>
+        <line x1="94" y1="70" x2="94" y2="30" stroke="#1e5fd0" stroke-width="3" marker-end="url(#m11b)"/>
+        <line x1="120" y1="70" x2="120" y2="30" stroke="#1e5fd0" stroke-width="3" marker-end="url(#m11b)"/>
+        <line x1="42" y1="128" x2="42" y2="88" stroke="#1e5fd0" stroke-width="3" marker-end="url(#m11b)"/>
+        <line x1="68" y1="128" x2="68" y2="88" stroke="#1e5fd0" stroke-width="3" marker-end="url(#m11b)"/>
+        <line x1="94" y1="128" x2="94" y2="88" stroke="#1e5fd0" stroke-width="3" marker-end="url(#m11b)"/>
+        <line x1="120" y1="128" x2="120" y2="88" stroke="#1e5fd0" stroke-width="3" marker-end="url(#m11b)"/>
+        <text x="81" y="162" fill="#1b2a4a" text-anchor="middle" font-weight="700">(1)</text>
+        <rect x="157" y="18" width="122" height="122" rx="10" fill="#f6f9ff" stroke="#dbe8ff"/>
+        <line x1="179" y1="70" x2="179" y2="30" stroke="#1e5fd0" stroke-width="3" marker-end="url(#m11b)"/>
+        <line x1="205" y1="30" x2="205" y2="70" stroke="#1e5fd0" stroke-width="3" marker-end="url(#m11b)"/>
+        <line x1="231" y1="70" x2="231" y2="30" stroke="#1e5fd0" stroke-width="3" marker-end="url(#m11b)"/>
+        <line x1="257" y1="30" x2="257" y2="70" stroke="#1e5fd0" stroke-width="3" marker-end="url(#m11b)"/>
+        <line x1="179" y1="88" x2="179" y2="128" stroke="#1e5fd0" stroke-width="3" marker-end="url(#m11b)"/>
+        <line x1="205" y1="128" x2="205" y2="88" stroke="#1e5fd0" stroke-width="3" marker-end="url(#m11b)"/>
+        <line x1="231" y1="88" x2="231" y2="128" stroke="#1e5fd0" stroke-width="3" marker-end="url(#m11b)"/>
+        <line x1="257" y1="128" x2="257" y2="88" stroke="#1e5fd0" stroke-width="3" marker-end="url(#m11b)"/>
+        <text x="218" y="162" fill="#1b2a4a" text-anchor="middle" font-weight="700">(2)</text>
+        <rect x="294" y="18" width="122" height="122" rx="10" fill="#f6f9ff" stroke="#dbe8ff"/>
+        <line x1="316" y1="70" x2="316" y2="30" stroke="#1e5fd0" stroke-width="3" marker-end="url(#m11b)"/>
+        <line x1="342" y1="40" x2="342" y2="60" stroke="#1e5fd0" stroke-width="3" marker-end="url(#m11b)"/>
+        <line x1="368" y1="70" x2="368" y2="30" stroke="#1e5fd0" stroke-width="3" marker-end="url(#m11b)"/>
+        <line x1="394" y1="40" x2="394" y2="60" stroke="#1e5fd0" stroke-width="3" marker-end="url(#m11b)"/>
+        <line x1="316" y1="98" x2="316" y2="118" stroke="#1e5fd0" stroke-width="3" marker-end="url(#m11b)"/>
+        <line x1="342" y1="128" x2="342" y2="88" stroke="#1e5fd0" stroke-width="3" marker-end="url(#m11b)"/>
+        <line x1="368" y1="98" x2="368" y2="118" stroke="#1e5fd0" stroke-width="3" marker-end="url(#m11b)"/>
+        <line x1="394" y1="128" x2="394" y2="88" stroke="#1e5fd0" stroke-width="3" marker-end="url(#m11b)"/>
+        <text x="355" y="162" fill="#1b2a4a" text-anchor="middle" font-weight="700">(3)</text>
+        <rect x="431" y="18" width="122" height="122" rx="10" fill="#f6f9ff" stroke="#dbe8ff"/>
+        <line x1="447.2" y1="66" x2="458.8" y2="34" stroke="#1e5fd0" stroke-width="3" marker-end="url(#m11b)"/>
+        <line x1="484.8" y1="34" x2="473.2" y2="66" stroke="#1e5fd0" stroke-width="3" marker-end="url(#m11b)"/>
+        <line x1="488.1" y1="48.5" x2="521.9" y2="51.5" stroke="#1e5fd0" stroke-width="3" marker-end="url(#m11b)"/>
+        <line x1="545.7" y1="58.5" x2="516.3" y2="41.5" stroke="#1e5fd0" stroke-width="3" marker-end="url(#m11b)"/>
+        <line x1="447.2" y1="92" x2="458.8" y2="124" stroke="#1e5fd0" stroke-width="3" marker-end="url(#m11b)"/>
+        <line x1="467" y1="120" x2="491" y2="96" stroke="#1e5fd0" stroke-width="3" marker-end="url(#m11b)"/>
+        <line x1="521" y1="102.2" x2="489" y2="113.8" stroke="#1e5fd0" stroke-width="3" marker-end="url(#m11b)"/>
+        <line x1="518" y1="97.1" x2="544" y2="118.9" stroke="#1e5fd0" stroke-width="3" marker-end="url(#m11b)"/>
+        <text x="492" y="162" fill="#1b2a4a" text-anchor="middle" font-weight="700">(4)</text>
+      </svg>`,
+      invchi: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 270" class="w-full max-w-[460px] mx-auto" role="img" aria-label="Grafik 1/chi terhadap suhu T">
+        <defs><marker id="m10" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1b2a4a"/></marker></defs>
+        <line x1="35" y1="225" x2="445" y2="225" stroke="#1b2a4a" stroke-width="1.6" marker-end="url(#m10)"/>
+        <line x1="150" y1="250" x2="150" y2="14" stroke="#1b2a4a" stroke-width="1.6" marker-end="url(#m10)"/>
+        <line x1="150" y1="225" x2="330" y2="45" stroke="#1e5fd0" stroke-width="2.6"/>
+        <line x1="230" y1="225" x2="420" y2="40" stroke="#e8a317" stroke-width="2.6"/>
+        <line x1="90" y1="225" x2="175" y2="192.5" stroke="#0b8f6a" stroke-width="2" stroke-dasharray="6 5"/>
+        <line x1="175" y1="192.5" x2="430" y2="95" stroke="#0b8f6a" stroke-width="2.6"/>
+        <text x="316" y="40" fill="#1e5fd0" font-weight="700">1</text>
+        <text x="428" y="40" fill="#b87a00" font-weight="700">2</text>
+        <text x="438" y="100" fill="#0b8f6a" font-weight="700">3</text>
+        <text x="140" y="244" fill="#1b2a4a" text-anchor="middle" font-size="13">0</text>
+        <text x="230" y="246" fill="#1b2a4a" font-family="Times New Roman, serif" font-style="italic" font-size="17" text-anchor="middle">θ</text>
+        <text x="90" y="246" fill="#1b2a4a" font-family="Times New Roman, serif" font-style="italic" font-size="17" text-anchor="middle">−θ</text>
+        <text x="440" y="212" fill="#1b2a4a" font-family="Times New Roman, serif" font-style="italic" font-size="17" text-anchor="end">T</text>
+        <text x="158" y="24" fill="#1b2a4a" font-family="Times New Roman, serif" font-style="italic" font-size="17">1/χ</text>
+      </svg>`,
+      pauli: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300" class="w-full max-w-[460px] mx-auto" role="img" aria-label="Paramagnetisme Pauli pada sub-pita spin">
+        <defs><marker id="m12" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1b2a4a"/></marker></defs>
+        <path d="M230 110 L341 110 C320 175 280 250 230 262 Z" fill="#dbe8ff"/>
+        <path d="M230 110 L128.2 110 C150 170 185 225 230 238 Z" fill="#dbe8ff"/>
+        <path d="M230 110 L341 110 L336.5 122 L230 122 Z" fill="#e8a317" opacity=".9"/>
+        <path d="M354.1 72 C330 155 290 245 230 262" fill="none" stroke="#1e5fd0" stroke-width="2.6"/>
+        <path d="M114 72 C138 150 175 220 230 238" fill="none" stroke="#1e5fd0" stroke-width="2.6"/>
+        <line x1="40" y1="110" x2="420" y2="110" stroke="#1b2a4a" stroke-width="1.6" stroke-dasharray="6 4"/>
+        <text x="36" y="115" fill="#1b2a4a" font-family="Times New Roman, serif" font-style="italic" font-size="17" text-anchor="end">E<tspan font-size="12" dy="4">F</tspan></text>
+        <line x1="230" y1="285" x2="230" y2="14" stroke="#1b2a4a" stroke-width="1.6" marker-end="url(#m12)"/>
+        <text x="238" y="24" fill="#1b2a4a" font-family="Times New Roman, serif" font-style="italic" font-size="17">E</text>
+        <text x="110" y="42" fill="#1b2a4a" text-anchor="middle" font-weight="700">spin ↓</text>
+        <text x="350" y="42" fill="#1b2a4a" text-anchor="middle" font-weight="700">spin ↑ (∥ B)</text>
+        <line x1="205" y1="238" x2="222" y2="238" stroke="#8a97ad" stroke-width="1.6"/>
+        <line x1="205" y1="262" x2="222" y2="262" stroke="#8a97ad" stroke-width="1.6"/>
+        <text x="200" y="254" font-size="12" fill="#1b2a4a" text-anchor="end">2μ<tspan font-size="9" dy="3">B</tspan><tspan dy="-3"> B</tspan></text>
+      </svg>`,
+      domain: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 195" class="w-full max-w-[520px] mx-auto" role="img" aria-label="Tiga konfigurasi domain magnetik">
+        <defs><marker id="m14b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1e5fd0"/></marker></defs>
+        <rect x="30" y="25" width="120" height="120" fill="#f6f9ff" stroke="#1b2a4a" stroke-width="1.6"/>
+        <line x1="90" y1="125" x2="90" y2="45" stroke="#1e5fd0" stroke-width="3.5" marker-end="url(#m14b)"/>
+        <path d="M78 25 C40 -5 -5 40 12 85 C25 130 45 165 78 145" stroke="#8a97ad" stroke-dasharray="4 4" fill="none" stroke-width="1.4"/>
+        <path d="M102 25 C140 -5 185 40 168 85 C155 130 135 165 102 145" stroke="#8a97ad" stroke-dasharray="4 4" fill="none" stroke-width="1.4"/>
+        <rect x="200" y="25" width="120" height="120" fill="#f6f9ff" stroke="#1b2a4a" stroke-width="1.6"/>
+        <line x1="260" y1="25" x2="260" y2="145" stroke="#1b2a4a" stroke-width="1.6"/>
+        <line x1="230" y1="125" x2="230" y2="45" stroke="#1e5fd0" stroke-width="3.5" marker-end="url(#m14b)"/>
+        <line x1="290" y1="45" x2="290" y2="125" stroke="#1e5fd0" stroke-width="3.5" marker-end="url(#m14b)"/>
+        <path d="M230 25 C238 8 282 8 290 25" stroke="#8a97ad" stroke-dasharray="4 4" fill="none" stroke-width="1.4"/>
+        <path d="M230 145 C238 162 282 162 290 145" stroke="#8a97ad" stroke-dasharray="4 4" fill="none" stroke-width="1.4"/>
+        <rect x="370" y="25" width="120" height="120" fill="#f6f9ff" stroke="#1b2a4a" stroke-width="1.6"/>
+        <line x1="370" y1="25" x2="490" y2="145" stroke="#1b2a4a" stroke-width="1.6"/>
+        <line x1="490" y1="25" x2="370" y2="145" stroke="#1b2a4a" stroke-width="1.6"/>
+        <line x1="388" y1="110" x2="388" y2="60" stroke="#1e5fd0" stroke-width="3.5" marker-end="url(#m14b)"/>
+        <line x1="405" y1="40" x2="455" y2="40" stroke="#1e5fd0" stroke-width="3.5" marker-end="url(#m14b)"/>
+        <line x1="472" y1="60" x2="472" y2="110" stroke="#1e5fd0" stroke-width="3.5" marker-end="url(#m14b)"/>
+        <line x1="455" y1="130" x2="405" y2="130" stroke="#1e5fd0" stroke-width="3.5" marker-end="url(#m14b)"/>
+        <text x="90" y="180" fill="#1b2a4a" text-anchor="middle" font-weight="700">(1)</text>
+        <text x="260" y="180" fill="#1b2a4a" text-anchor="middle" font-weight="700">(2)</text>
+        <text x="430" y="180" fill="#1b2a4a" text-anchor="middle" font-weight="700">(3)</text>
+      </svg>`,
+      bh: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" class="w-full max-w-[420px] mx-auto" role="img" aria-label="Kurva histeresis B-H bahan magnetik lunak A dan keras B">
+        <defs><marker id="m13" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1b2a4a"/></marker></defs>
+        <line x1="20" y1="150" x2="400" y2="150" stroke="#1b2a4a" stroke-width="1.6" marker-end="url(#m13)"/>
+        <line x1="210" y1="290" x2="210" y2="12" stroke="#1b2a4a" stroke-width="1.6" marker-end="url(#m13)"/>
+        <path d="M40 243 C110 242 125 148 145 105 C165 65 205 57 380 56.5" fill="none" stroke="#e8a317" stroke-width="2.6"/>
+        <path d="M40 243.5 C215 243 255 235 275 195 C295 152 310 58 380 57" fill="none" stroke="#e8a317" stroke-width="2.6"/>
+        <path d="M40 260 C175 260 185 250 198 160 C210 65 220 40 380 40" fill="none" stroke="#1e5fd0" stroke-width="2.6"/>
+        <path d="M40 260 C200 260 210 235 222 140 C235 50 245 40 380 40" fill="none" stroke="#1e5fd0" stroke-width="2.6"/>
+        <text x="236" y="30" font-weight="700" fill="#1e5fd0">A</text>
+        <text x="296" y="140" font-weight="700" fill="#a86d00">B</text>
+        <text x="396" y="170" fill="#1b2a4a" font-family="Times New Roman, serif" font-style="italic" font-size="17" text-anchor="end">H</text>
+        <text x="220" y="26" fill="#1b2a4a" font-family="Times New Roman, serif" font-style="italic" font-size="17">B</text>
+      </svg>`
+    };
+
+    // Data Lengkap 60 Soal, Opsi, Kunci Jawaban, dan Pembahasan
+    // Format: [babIdx, topik, soalHtml, [opsA..E], kunciHuruf, pembahasanHtml, figKey(opsional)]
+    const SOAL_DATA = [
+      // ==================== BAB 1: PITA ENERGI DALAM PADATAN (1 - 17) ====================
+      [
+        0, "Spektrum energi",
+        "Ketika $N$ atom identik didekatkan hingga membentuk kristal, satu tingkat energi atomik (tanpa memperhitungkan spin) akan …",
+        [
+          "tetap satu tingkat, hanya bergeser ke energi lebih rendah",
+          "terpecah menjadi 2 tingkat: ikatan dan anti-ikatan",
+          "terpecah menjadi $N$ tingkat yang sangat rapat sehingga membentuk pita",
+          "terpecah menjadi $N^2$ tingkat yang tersebar merata",
+          "lenyap karena seluruh elektron menjadi bebas"
+        ],
+        "C",
+        "<strong>Jawaban Benar: C.</strong> Ketika $N$ atom identik berinteraksi membentuk kisi kristal, tumpang tindih fungsi gelombang antaratom menghilangkan degenerasi tingkat energi atomik tunggal sehingga terpecah menjadi $N$ sub-tingkat yang jarak energinya sangat kecil ($\sim 10^{-22}\\,\\text{eV}$), membentuk sebuah <em>pita energi</em> kontinu."
+      ],
+      [
+        0, "Teorema Bloch",
+        "Menurut teorema Bloch, fungsi gelombang elektron dalam potensial periodik dapat ditulis $\\psi_{\\mathbf{k}}(\\mathbf{r}) = e^{i\\mathbf{k}\\cdot\\mathbf{r}}\\,u_{\\mathbf{k}}(\\mathbf{r})$. Sifat fungsi $u_{\\mathbf{k}}(\\mathbf{r})$ adalah …",
+        [
+          "konstan di seluruh kristal",
+          "meluruh eksponensial menjauhi inti atom",
+          "bernilai nol di setiap posisi inti",
+          "periodik dengan periode yang sama dengan kisi kristal",
+          "periodik dengan periode dua kali konstanta kisi"
+        ],
+        "D",
+        "<strong>Jawaban Benar: D.</strong> Teorema Bloch menyatakan bahwa fungsi eigen elektron dalam potensial periodik $V(\\mathbf{r} + \\mathbf{R}) = V(\\mathbf{r})$ merupakan hasil kali gelombang datar $e^{i\\mathbf{k}\\cdot\\mathbf{r}}$ dengan fungsi modulasi $u_{\\mathbf{k}}(\\mathbf{r})$ yang memiliki periodisitas kisi kristal yang sama: $u_{\\mathbf{k}}(\\mathbf{r} + \\mathbf{R}) = u_{\\mathbf{k}}(\\mathbf{r})$."
+      ],
+      [
+        0, "Simetri pita dalam ruang-k",
+        "Sifat simetri pita energi $E(\\mathbf{k})$ dalam ruang-$\\mathbf{k}$ yang benar ($\\mathbf{G}$ = vektor kisi resiprok, kristal dengan simetri pembalikan waktu) adalah …",
+        [
+          "$E(\\mathbf{k}) = -E(-\\mathbf{k})$",
+          "$E(\\mathbf{k}+\\mathbf{G}) = E(\\mathbf{k})$ dan $E(-\\mathbf{k}) = E(\\mathbf{k})$",
+          "$E(2\\mathbf{k}) = E(\\mathbf{k})$",
+          "$E(\\mathbf{k}+\\mathbf{G}) = E(\\mathbf{k}) + \\hbar^2 G^2/2m$",
+          "$E(\\mathbf{k})$ hanya bergantung pada arah $\\mathbf{k}$, bukan besarnya"
+        ],
+        "B",
+        "<strong>Jawaban Benar: B.</strong> Energi pita bersifat periodik dalam ruang kisi resiprok sehingga $E(\\mathbf{k}+\\mathbf{G}) = E(\\mathbf{k})$, dan berdasarkan simetri pembalikan waktu (time-reversal symmetry) berlaku $E(-\\mathbf{k}) = E(\\mathbf{k})$."
+      ],
+      [
+        0, "Jumlah keadaan dalam pita",
+        "Sebuah kristal satu dimensi terdiri atas $N$ sel satuan (satu atom per sel). Jumlah elektron maksimum yang dapat ditampung oleh satu pita energi adalah …",
+        [
+          "$N/2$",
+          "$N$",
+          "$2N$",
+          "$4N$",
+          "$N^2$"
+        ],
+        "C",
+        "<strong>Jawaban Benar: C.</strong> Berdasarkan syarat batas periodik Born–von Kármán, terdapat tepat $N$ nilai vektor gelombang $\\mathbf{k}$ yang diizinkan di dalam zona Brillouin pertama. Menurut prinsip larangan Pauli, setiap keadaan $\\mathbf{k}$ dapat diisi oleh $2$ elektron (spin $\\uparrow$ dan spin $\\downarrow$), sehingga kapasitas maksimum satu pita adalah $N \\times 2 = 2N$ elektron."
+      ],
+      [
+        0, "Model hampir bebas-elektron",
+        "Dalam model elektron hampir bebas, celah energi pada kristal satu dimensi berkonstanta kisi $a$ muncul pada vektor gelombang …",
+        [
+          "$k = 0$ saja",
+          "$k = \\pm \\dfrac{\\pi}{2a}$",
+          "$k = \\pm \\dfrac{\\pi}{a}$, yaitu di batas zona Brillouin, akibat refleksi Bragg",
+          "$k = \\pm \\dfrac{a}{\\pi}$",
+          "pada sembarang nilai $k$ secara acak"
+        ],
+        "C",
+        "<strong>Jawaban Benar: C.</strong> Celah energi terbuka ketika gelombang elektron memenuhi kondisi refleksi Bragg $2k = G$, dengan vektor kisi resiprok terkecil $G = \\pm \\dfrac{2\\pi}{a}$. Dengan demikian, celah muncul di batas zona Brillouin pertama pada $k = \\pm \\dfrac{\\pi}{a}$."
+      ],
+      [
+        0, "Kesenjangan energi",
+        "Dalam model elektron hampir bebas, lebar celah energi di batas zona Brillouin pertama ditentukan oleh komponen Fourier potensial kisi $U_G$. Jika $|U_G| = 0{,}3\\ \\text{eV}$, lebar celahnya adalah …",
+        [
+          "$0{,}15\\ \\text{eV}$",
+          "$0{,}3\\ \\text{eV}$",
+          "$0{,}6\\ \\text{eV}$",
+          "$0{,}9\\ \\text{eV}$",
+          "$1{,}2\\ \\text{eV}$"
+        ],
+        "C",
+        "<strong>Jawaban Benar: C.</strong> Dari persamaan sekuler dua gelombang di batas zona Brillouin, pembelahan energi menghasilkan celah pita sebesar $E_g = 2|U_G|$. Dengan $|U_G| = 0{,}3\\ \\text{eV}$, diperoleh $E_g = 2 \\times 0{,}3\\ \\text{eV} = 0{,}6\\ \\text{eV}$."
+      ],
+      [
+        0, "Logam, insulator, dan semikonduktor",
+        "Logam alkali tanah seperti Mg memiliki 2 elektron valensi per sel primitif, tetapi tetap bersifat logam. Penjelasan yang tepat adalah …",
+        [
+          "pita valensinya terisi tepat setengah",
+          "pita-pita energinya saling tumpang tindih sehingga tidak ada celah antara keadaan terisi dan kosong",
+          "celah energinya sangat lebar",
+          "elektron valensinya terikat sangat kuat pada inti",
+          "jumlah elektron valensi genap selalu menghasilkan logam"
+        ],
+        "B",
+        "<strong>Jawaban Benar: B.</strong> Meskipun 2 elektron valensi per sel cukup untuk mengisi penuh satu pita ($2N$ elektron), dalam struktur kristal tiga dimensi (seperti Mg) pita valensi bagian atas bertumpang tindih (<em>overlap</em>) dengan pita konduksi di atasnya sehingga tidak terdapat celah energi dan elektron dapat bergerak bebas."
+      ],
+      [
+        0, "Logam, insulator, dan semikonduktor",
+        "Gambar menunjukkan skema pita energi tiga bahan pada $T = 0\\ \\text{K}$ (biru = keadaan terisi elektron, putih = kosong). Bahan (a), (b), dan (c) berturut-turut adalah …",
+        [
+          "logam, semikonduktor, insulator",
+          "insulator, semikonduktor, logam",
+          "semikonduktor, insulator, logam",
+          "insulator, logam, semikonduktor",
+          "logam, insulator, semikonduktor"
+        ],
+        "B",
+        "<strong>Jawaban Benar: B.</strong> Pada diagram: (a) pita valensi penuh dan terpisah oleh celah energi yang lebar dari pita konduksi kosong $\\rightarrow$ <strong>insulator</strong>; (b) pita valensi penuh dengan celah energi yang sempit ($\\sim 1\\ \\text{eV}$) $\\rightarrow$ <strong>semikonduktor</strong>; (c) pita terisi hanya sebagian hingga tingkat Fermi $E_F$ $\\rightarrow$ <strong>logam</strong>.",
+        "pita3"
+      ],
+      [
+        0, "Kerapatan keadaan",
+        "Untuk gas elektron bebas tiga dimensi, kerapatan keadaan memenuhi $g(E) \\propto \\sqrt{E}$. Jika energi dinaikkan dari $E$ menjadi $4E$, kerapatan keadaannya menjadi …",
+        [
+          "$\\tfrac{1}{4}$ kali",
+          "$\\tfrac{1}{2}$ kali",
+          "sama",
+          "$2$ kali",
+          "$4$ kali"
+        ],
+        "D",
+        "<strong>Jawaban Benar: D.</strong> Karena $g(E) \\propto E^{1/2}$, perbandingan kerapatan keadaan pada $4E$ terhadap $E$ adalah $\\dfrac{g(4E)}{g(E)} = \\sqrt{\\dfrac{4E}{E}} = \\sqrt{4} = 2$ kali semula."
+      ],
+      [
+        0, "Kerapatan keadaan",
+        "Grafik yang tepat menggambarkan kerapatan keadaan $g(E)$ gas elektron bebas tiga dimensi adalah …",
+        [
+          "grafik (1)",
+          "grafik (2)",
+          "grafik (3)",
+          "grafik (4)",
+          "grafik (1) dan (3)"
+        ],
+        "B",
+        "<strong>Jawaban Benar: B.</strong> Untuk gas elektron bebas 3D, $g_{3D}(E) \\propto \\sqrt{E}$ yang ditunjukkan oleh kurva parabola cekung ke bawah dari titik asal pada <strong>grafik (2)</strong>. Sebagai pembanding: grafik (1) konstan untuk sistem 2D, grafik (3) linear, dan grafik (4) $\\propto 1/\\sqrt{E}$ untuk sistem 1D.",
+        "dos"
+      ],
+      [
+        0, "Kecepatan elektron Bloch",
+        "Kecepatan elektron Bloch diberikan oleh $v = \\dfrac{1}{\\hbar}\\dfrac{dE}{dk}$. Di batas zona Brillouin, tempat kurva $E(k)$ mendatar, kecepatan elektron bernilai …",
+        [
+          "maksimum",
+          "sama dengan kecepatan cahaya",
+          "nol",
+          "tak hingga",
+          "sama dengan kecepatan Fermi"
+        ],
+        "C",
+        "<strong>Jawaban Benar: C.</strong> Kecepatan grup elektron Bloch berbanding lurus dengan gradien kurva dispersi $\\dfrac{dE}{dk}$. Di batas zona Brillouin ($k = \\pm \\pi/a$), kurva $E(k)$ memiliki kemiringan mendatar ($\\dfrac{dE}{dk} = 0$), sehingga $v = 0$ (gelombang tegak)."
+      ],
+      [
+        0, "Kecepatan elektron Bloch",
+        "Gambar menunjukkan pita energi $E(k)$ dalam skema zona tereduksi. Di antara titik P, Q, dan R pada pita bawah, kecepatan elektron Bloch paling besar terdapat di titik …",
+        [
+          "P",
+          "Q",
+          "R",
+          "P dan R sama besar",
+          "semua titik sama besar"
+        ],
+        "B",
+        "<strong>Jawaban Benar: B.</strong> Karena $v = \\dfrac{1}{\\hbar}\\dfrac{dE}{dk}$, besarnya kecepatan sebanding dengan kemiringan (gradien) garis singgung kurva $E(k)$. Titik P (minimum) dan R (mendekati puncak batas zona) memiliki kemiringan landai/mendatar, sedangkan kemiringan terbesar berada di sekitar titik belok <strong>Q</strong>.",
+        "ek"
+      ],
+      [
+        0, "Dinamika elektron dalam medan listrik",
+        "Elektron dalam suatu pita energi dikenai medan listrik konstan dan diandaikan tidak mengalami hamburan sama sekali. Menurut $\\hbar\\,\\dfrac{d\\mathbf{k}}{dt} = -e\\mathbf{E}$, gerak elektron dalam ruang nyata berupa …",
+        [
+          "gerak lurus dipercepat beraturan tanpa batas",
+          "diam di tempat",
+          "osilasi periodik (osilasi Bloch)",
+          "gerak melingkar dengan frekuensi siklotron",
+          "gerak acak (difusi)"
+        ],
+        "C",
+        "<strong>Jawaban Benar: C.</strong> Tanpa hamburan, vektor gelombang $k$ bertambah secara linear terhadap waktu hingga mencapai batas zona Brillouin $+\\pi/a$, lalu terpantul secara periodik ke $-\\pi/a$. Akibatnya kecepatan $v(k) \\propto \\sin(ka)$ berubah tanda secara periodik sehingga elektron berosilasi maju-mundur di ruang nyata (<strong>osilasi Bloch</strong>)."
+      ],
+      [
+        0, "Massa efektif dinamis",
+        "Massa efektif dinamis didefinisikan $m^* = \\hbar^2 \\Big/ \\dfrac{d^2E}{dk^2}$. Untuk elektron di dekat puncak (maksimum) pita energi, massa efektifnya …",
+        [
+          "positif dan sama dengan massa elektron bebas",
+          "nol",
+          "tak hingga",
+          "positif dan sangat besar",
+          "negatif, sehingga keadaan kosong di sana lebih mudah dipandang sebagai hole bermassa positif"
+        ],
+        "E",
+        "<strong>Jawaban Benar: E.</strong> Di dekat puncak (maksimum lokal) pita energi, kurva $E(k)$ cekung ke bawah sehingga turunan keduanya negatif ($\\dfrac{d^2E}{dk^2} < 0$). Ini menghasilkan massa efektif elektron $m^* < 0$, yang secara fisis lebih mudah diperlakukan sebagai kuasipartikel <em>hole</em> bermuatan $+e$ dan bermassa efektif positif."
+      ],
+      [
+        0, "Massa efektif dinamis",
+        "Perhatikan kembali pita energi $E(k)$ pada gambar. Titik yang massa efektif elektronnya bernilai negatif adalah …",
+        [
+          "P",
+          "Q",
+          "R",
+          "P dan Q",
+          "tidak ada"
+        ],
+        "C",
+        "<strong>Jawaban Benar: C.</strong> Tanda massa efektif $m^* = \\hbar^2 / (d^2E/dk^2)$ ditentukan oleh kelengkungan kurva $E(k)$: titik P berada di bagian cekung ke atas ($m^* > 0$), titik Q di titik belok ($d^2E/dk^2 \\approx 0$), dan hanya titik <strong>R</strong> yang berada di bagian cekung ke bawah ($d^2E/dk^2 < 0 \\Rightarrow m^* < 0$).",
+        "ek"
+      ],
+      [
+        0, "Konduktivitas listrik",
+        "Konduktivitas listrik dinyatakan $\\sigma = \\dfrac{ne^2\\tau}{m^*}$. Jika waktu relaksasi $\\tau$ menjadi 2 kali semula dan massa efektif $m^*$ juga menjadi 2 kali semula ($n$ tetap), maka $\\sigma$ menjadi …",
+        [
+          "$\\tfrac{1}{4}$ kali",
+          "$\\tfrac{1}{2}$ kali",
+          "tetap",
+          "$2$ kali",
+          "$4$ kali"
+        ],
+        "C",
+        "<strong>Jawaban Benar: C.</strong> Dari persamaan $\\sigma = \\dfrac{ne^2\\tau}{m^*}$, terlihat bahwa $\\sigma \\propto \\dfrac{\\tau}{m^*}$. Ketika $\\tau' = 2\\tau$ dan $m^{*\\prime} = 2m^*$, rasionya menjadi $\\dfrac{2\\tau}{2m^*} = \\dfrac{\\tau}{m^*}$ (faktor $2/2 = 1$), sehingga konduktivitas $\\sigma$ <strong>tetap</strong>."
+      ],
+      [
+        0, "Dinamika elektron dalam medan magnet",
+        "Dalam medan magnet $B$, elektron bergerak sepanjang permukaan energi konstan di ruang-$\\mathbf{k}$ dengan frekuensi siklotron $\\omega_c = \\dfrac{eB}{m^*}$. Pada $B$ yang sama, bahan dengan massa efektif lebih kecil memiliki $\\omega_c$ …",
+        [
+          "lebih kecil",
+          "sama besar",
+          "lebih besar",
+          "nol",
+          "bertanda negatif"
+        ],
+        "C",
+        "<strong>Jawaban Benar: C.</strong> Karena frekuensi siklotron $\\omega_c = \\dfrac{eB}{m^*}$ berbanding terbalik dengan massa efektif $m^*$, untuk medan magnet $B$ yang sama, massa efektif yang lebih kecil menghasilkan $\\omega_c$ yang <strong>lebih besar</strong>."
+      ],
+
+      // ==================== BAB 2: SEMIKONDUKTOR (18 - 31) ====================
+      [
+        1, "Struktur dan ikatan kristal",
+        "Silikon dan germanium mengkristal dalam struktur intan. Ciri ikatan pada struktur ini adalah …",
+        [
+          "ikatan ionik dengan 6 tetangga terdekat",
+          "ikatan logam dengan 12 tetangga terdekat",
+          "ikatan kovalen hibrid $sp^3$ dengan 4 tetangga terdekat dalam susunan tetrahedral",
+          "ikatan van der Waals dengan 8 tetangga terdekat",
+          "ikatan hidrogen dengan 2 tetangga terdekat"
+        ],
+        "C",
+        "<strong>Jawaban Benar: C.</strong> Atom Si dan Ge (golongan IV) masing-masing memiliki 4 elektron valensi yang membentuk orbital hibrida $sp^3$, berikatan secara kovalen dengan 4 atom tetangga terdekat membentuk geometri tetrahedral."
+      ],
+      [
+        1, "Struktur pita",
+        "Semikonduktor disebut bercelah langsung (<em>direct gap</em>), seperti GaAs, apabila …",
+        [
+          "pita valensi dan pita konduksi saling bersentuhan",
+          "maksimum pita valensi dan minimum pita konduksi terletak pada nilai $\\mathbf{k}$ yang sama",
+          "celah energinya lebih kecil dari $1\\ \\text{eV}$",
+          "transisi elektron antarpita selalu memerlukan fonon",
+          "minimum pita konduksi berada di batas zona Brillouin"
+        ],
+        "B",
+        "<strong>Jawaban Benar: B.</strong> Pada semikonduktor <em>direct gap</em> (seperti GaAs), puncak pita valensi dan dasar pita konduksi berada pada vektor gelombang $\\mathbf{k}$ yang sama (umumnya $\\mathbf{k}=0$), sehingga transisi optik dapat berlangsung langsung dengan menyerap/memancarkan foton tanpa bantuan momentum fonon."
+      ],
+      [
+        1, "Semikonduktor intrinsik",
+        "Konsentrasi pembawa intrinsik memenuhi $n_i \\propto T^{3/2}\\exp\\!\\left(-\\dfrac{E_g}{2k_BT}\\right)$. Pada suhu yang sama, semikonduktor dengan celah energi lebih besar memiliki $n_i$ …",
+        [
+          "lebih besar secara eksponensial",
+          "sama besar",
+          "lebih kecil secara eksponensial",
+          "lebih kecil secara linear",
+          "nol pada semua suhu"
+        ],
+        "C",
+        "<strong>Jawaban Benar: C.</strong> Karena $E_g$ berada di dalam pangkat eksponensial bertanda negatif $\\exp(-E_g / 2k_BT)$, semakin besar celah pita $E_g$, semakin sulit elektron tereksitasi secara termal melewati celah tersebut sehingga $n_i$ <strong>lebih kecil secara eksponensial</strong>."
+      ],
+      [
+        1, "Keadaan pengotor",
+        "Energi ionisasi donor dapat diperkirakan dengan model hidrogenik. Untuk semikonduktor dengan $m^*/m = 0{,}2$ dan $\\varepsilon_r = 10$, energi ionisasi donor kira-kira …",
+        [
+          "$0{,}27\\ \\text{meV}$",
+          "$2{,}7\\ \\text{meV}$",
+          "$27\\ \\text{meV}$",
+          "$0{,}27\\ \\text{eV}$",
+          "$2{,}7\\ \\text{eV}$"
+        ],
+        "C",
+        "<strong>Jawaban Benar: C.</strong> Menggunakan model atom hidrogen dalam medium dielektrik:<br>$$E_d = 13{,}6\\ \\text{eV} \\times \\frac{m^*/m}{\\varepsilon_r^2} = 13{,}6 \\times \\frac{0{,}2}{10^2} = 13{,}6 \\times 0{,}002 = 0{,}0272\\ \\text{eV} \\approx 27\\ \\text{meV}.$$"
+      ],
+      [
+        1, "Keadaan pengotor",
+        "Gambar menunjukkan diagram energi suatu semikonduktor yang mengandung pengotor dengan tingkat energi $E_x$ (garis putus-putus) sedikit di bawah $E_c$. Pernyataan yang tepat adalah …",
+        [
+          "$E_x$ adalah tingkat akseptor dan bahan bertipe-p",
+          "$E_x$ adalah tingkat donor dan bahan bertipe-n",
+          "$E_x$ adalah tingkat Fermi intrinsik",
+          "$E_x$ adalah tepi pita valensi kedua",
+          "$E_x$ menunjukkan lebar celah energi bahan"
+        ],
+        "B",
+        "<strong>Jawaban Benar: B.</strong> Tingkat energi terlokalisasi $E_x$ yang terletak tepat di bawah dasar pita konduksi $E_c$ (dengan energi ikat kecil $\\sim$ puluhan meV) mudah menyumbangkan elektron ke pita konduksi, sehingga $E_x$ merupakan <strong>tingkat donor</strong> dan semikonduktornya bertipe-n.",
+        "donor"
+      ],
+      [
+        1, "Statistik semikonduktor",
+        "Silikon pada suhu kamar memiliki $n_i = 10^{10}\\ \\text{cm}^{-3}$. Setelah didoping sehingga konsentrasi elektron $n = 10^{16}\\ \\text{cm}^{-3}$, konsentrasi hole $p$ adalah …",
+        [
+          "$10^{6}\\ \\text{cm}^{-3}$",
+          "$10^{4}\\ \\text{cm}^{-3}$",
+          "$10^{10}\\ \\text{cm}^{-3}$",
+          "$10^{16}\\ \\text{cm}^{-3}$",
+          "$10^{26}\\ \\text{cm}^{-3}$"
+        ],
+        "B",
+        "<strong>Jawaban Benar: B.</strong> Menurut hukum aksi massa pada kesetimbangan termal ($n\\,p = n_i^2$):<br>$$p = \\frac{n_i^2}{n} = \\frac{(10^{10})^2}{10^{16}} = \\frac{10^{20}}{10^{16}} = 10^4\\ \\text{cm}^{-3}.$$"
+      ],
+      [
+        1, "Statistik semikonduktor",
+        "Gambar menunjukkan $\\ln n$ terhadap $1/T$ untuk semikonduktor tipe-n. Daerah yang menunjukkan perilaku intrinsik adalah …",
+        [
+          "daerah I, karena pada suhu tinggi eksitasi elektron dari pita valensi ke pita konduksi mendominasi",
+          "daerah II, karena semua donor telah terionisasi",
+          "daerah III, karena elektron membeku pada tingkat donor",
+          "daerah II dan III",
+          "tidak ada daerah intrinsik pada grafik"
+        ],
+        "A",
+        "<strong>Jawaban Benar: A.</strong> Sumbu mendatar adalah $1/T$, sehingga bagian paling kiri (<strong>daerah I</strong>) bersesuaian dengan suhu $T$ yang sangat tinggi. Pada suhu tinggi, eksitasi pembawa intrinsik dari pita valensi ke pita konduksi jauh melampaui konsentrasi donor ($n_i \\gg N_d$), sehingga kurva menanjak curam dengan kemiringan $-E_g/2k_B$.",
+        "lnn"
+      ],
+      [
+        1, "Konduktivitas listrik",
+        "Konduktivitas semikonduktor dinyatakan $\\sigma = e\\,(n\\mu_e + p\\mu_h)$. Bagaimana konduktivitas semikonduktor intrinsik berubah jika suhunya dinaikkan?",
+        [
+          "turun, seperti pada logam",
+          "tetap, karena jumlah pembawa tidak berubah",
+          "naik tajam, karena jumlah pembawa bertambah secara eksponensial",
+          "naik linear terhadap suhu",
+          "turun drastis menjadi nol"
+        ],
+        "C",
+        "<strong>Jawaban Benar: C.</strong> Pada semikonduktor intrinsik ($n = p = n_i$), kenaikan suhu menyebabkan konsentrasi pembawa $n_i \\propto \\exp(-E_g/2k_BT)$ melonjak secara eksponensial. Kenaikan $n_i$ ini jauh lebih besar daripada penurunan mobilitas akibat hamburan fonon, sehingga $\\sigma$ naik tajam."
+      ],
+      [
+        1, "Mobilitas",
+        "Mobilitas pembawa dinyatakan $\\mu = \\dfrac{e\\tau}{m^*}$. Pada suhu tinggi, mobilitas dalam semikonduktor murni umumnya menurun terhadap kenaikan suhu. Mekanisme hamburan yang dominan adalah …",
+        [
+          "hamburan oleh pengotor terionisasi",
+          "hamburan oleh fonon (getaran kisi)",
+          "hamburan oleh permukaan sampel",
+          "hamburan antarelektron saja",
+          "tidak ada hamburan"
+        ],
+        "B",
+        "<strong>Jawaban Benar: B.</strong> Pada suhu tinggi, amplitudo getaran termal atom-atom kisi meningkat sehingga populasi fonon bertambah. Pembawa muatan lebih sering bertumbukan dengan fonon (<strong>hamburan fonon</strong>, $\\mu \\propto T^{-3/2}$), yang memperpendek waktu relaksasi $\\tau$ dan menurunkan mobilitas."
+      ],
+      [
+        1, "Efek medan magnet",
+        "Pada pengukuran efek Hall, informasi utama yang diperoleh dari tanda (polaritas) tegangan Hall adalah …",
+        [
+          "lebar celah energi",
+          "jenis pembawa muatan mayoritas (elektron atau hole)",
+          "massa efektif pembawa",
+          "konstanta dielektrik bahan",
+          "suhu Debye"
+        ],
+        "B",
+        "<strong>Jawaban Benar: B.</strong> Gaya Lorentz membelokkan elektron (muatan negatif) dan hole (muatan positif) ke sisi sampel yang sama untuk arah arus dan medan magnet yang tetap, sehingga menimbulkan polaritas tegangan Hall $V_H$ (dan koefisien Hall $R_H$) yang berlawanan tanda. Dengan demikian, tanda $V_H$ langsung menentukan jenis pembawa mayoritas (tipe-n atau tipe-p)."
+      ],
+      [
+        1, "Struktur pita semikonduktor nyata",
+        "Di sekitar $\\mathbf{k} = 0$, pita valensi semikonduktor seperti Si, Ge, dan GaAs terdiri atas …",
+        [
+          "satu pita tunggal berbentuk parabola",
+          "pita hole berat, pita hole ringan, dan pita split-off akibat interaksi spin–orbit",
+          "dua pita elektron bermassa negatif",
+          "pita konduksi yang tumpang tindih",
+          "pita datar tanpa dispersi"
+        ],
+        "B",
+        "<strong>Jawaban Benar: B.</strong> Puncak pita valensi semikonduktor kubik (Si, Ge, GaAs) yang berasal dari orbital atomik $p$ ($l=1$) terbelah oleh kopling spin–orbit menjadi tiga sub-pita di sekitar $\\mathbf{k}=0$: pita <em>heavy hole</em> (hole berat), pita <em>light hole</em> (hole ringan), dan pita <em>split-off</em>."
+      ],
+      [
+        1, "Sifat optik: proses penyerapan",
+        "Tepi serapan fundamental terjadi ketika energi foton sama dengan celah energi. Untuk semikonduktor dengan $E_g = 3{,}1\\ \\text{eV}$, panjang gelombang maksimum yang masih dapat diserap sekitar …",
+        [
+          "$200\\ \\text{nm}$",
+          "$310\\ \\text{nm}$",
+          "$400\\ \\text{nm}$",
+          "$620\\ \\text{nm}$",
+          "$1240\\ \\text{nm}$"
+        ],
+        "C",
+        "<strong>Jawaban Benar: C.</strong> Panjang gelombang ambang (maksimum) serapan optik dihitung dari $E_g = \\dfrac{hc}{\\lambda_{\\text{maks}}}$:<br>$$\\lambda_{\\text{maks}} \\approx \\frac{1240\\ \\text{eV}\\cdot\\text{nm}}{3{,}1\\ \\text{eV}} = 400\\ \\text{nm}.$$"
+      ],
+      [
+        1, "Sifat optik: proses penyerapan",
+        "Gambar menunjukkan koefisien serapan $\\alpha$ terhadap energi foton $\\hbar\\omega$ untuk dua semikonduktor, A dan B. Pernyataan yang tepat adalah …",
+        [
+          "kurva A bercelah tak langsung, karena serapannya naik tajam",
+          "kurva A bercelah langsung, karena serapan naik tajam tepat di atas $E_g$ tanpa memerlukan fonon",
+          "kurva B bercelah langsung, karena serapannya lebih kecil",
+          "kedua kurva menunjukkan semikonduktor bercelah langsung",
+          "bahan B tidak mengalami serapan sama sekali"
+        ],
+        "B",
+        "<strong>Jawaban Benar: B.</strong> Pada <strong>kurva A</strong>, koefisien serapan $\\alpha$ meningkat sangat curam ($\\alpha \\propto (\\hbar\\omega - E_g)^{1/2}$) tepat ketika $\\hbar\\omega > E_g$ karena transisi terjadi langsung secara vertikal di ruang-$\\mathbf{k}$ tanpa melibatkan fonon. Sebaliknya, kurva B naik lebih landai ($\\propto (\\hbar\\omega - E_g \\pm E_p)^2$) yang merupakan ciri khas semikonduktor celah tak langsung.",
+        "abs"
+      ],
+      [
+        1, "Difusi",
+        "Mobilitas elektron dalam Si adalah $0{,}14\\ \\text{m}^2/\\text{V}\\cdot\\text{s}$. Pada suhu kamar $\\left(\\dfrac{k_BT}{e} \\approx 0{,}025\\ \\text{V}\\right)$, koefisien difusi elektronnya adalah …",
+        [
+          "$3{,}5\\times10^{-4}\\ \\text{m}^2/\\text{s}$",
+          "$3{,}5\\times10^{-3}\\ \\text{m}^2/\\text{s}$",
+          "$3{,}5\\times10^{-2}\\ \\text{m}^2/\\text{s}$",
+          "$0{,}18\\ \\text{m}^2/\\text{s}$",
+          "$5{,}6\\ \\text{m}^2/\\text{s}$"
+        ],
+        "B",
+        "<strong>Jawaban Benar: B.</strong> Menggunakan relasi Einstein antara koefisien difusi $D$ dan mobilitas $\\mu$:<br>$$D = \\mu \\frac{k_BT}{e} = 0{,}14\\ \\text{m}^2/\\text{V}\\cdot\\text{s} \\times 0{,}025\\ \\text{V} = 0{,}0035\\ \\text{m}^2/\\text{s} = 3{,}5\\times 10^{-3}\\ \\text{m}^2/\\text{s}.$$"
+      ],
+
+      // ==================== BAB 3: SIFAT DIELEKTRIK DAN OPTIK PADATAN (32 - 44) ====================
+      [
+        2, "Tinjauan formula dasar",
+        "Suatu bahan dielektrik linear memiliki suseptibilitas listrik $\\chi = 4$. Konstanta dielektrik relatifnya adalah …",
+        [
+          "$0{,}25$",
+          "$3$",
+          "$4$",
+          "$5$",
+          "$16$"
+        ],
+        "D",
+        "<strong>Jawaban Benar: D.</strong> Hubungan antara konstanta dielektrik relatif (permitivitas relatif) $\\varepsilon_r$ dan suseptibilitas listrik $\\chi$ adalah $\\varepsilon_r = 1 + \\chi$. Untuk $\\chi = 4$, diperoleh $\\varepsilon_r = 1 + 4 = 5$."
+      ],
+      [
+        2, "Konstanta dielektrik dan polarisasi",
+        "Persamaan yang menghubungkan konstanta dielektrik makroskopik $\\varepsilon_r$ dengan polarizabilitas mikroskopik $\\alpha$ melalui medan lokal Lorentz adalah …",
+        [
+          "hukum Curie–Weiss",
+          "relasi Einstein",
+          "persamaan Clausius–Mossotti: $\\dfrac{\\varepsilon_r - 1}{\\varepsilon_r + 2} = \\dfrac{N\\alpha}{3\\varepsilon_0}$",
+          "hukum Wiedemann–Franz",
+          "hukum Bragg"
+        ],
+        "C",
+        "<strong>Jawaban Benar: C.</strong> Dengan menggunakan medan lokal Lorentz $\\mathbf{E}_{\\text{lok}} = \\mathbf{E} + \\dfrac{\\mathbf{P}}{3\\varepsilon_0}$ pada kristal kubik atau isotropik, diperoleh hubungan klasik antara $\\varepsilon_r$ makroskopik dan $\\alpha$ mikroskopik yang dikenal sebagai <strong>persamaan Clausius–Mossotti</strong>: $\\dfrac{\\varepsilon_r - 1}{\\varepsilon_r + 2} = \\dfrac{N\\alpha}{3\\varepsilon_0}$."
+      ],
+      [
+        2, "Sumber polarisasi",
+        "Polarisasi dalam padatan bersumber dari tiga mekanisme: elektronik, ionik, dan dipolar (orientasi). Pada frekuensi cahaya tampak $(\\sim 10^{15}\\ \\text{Hz})$, mekanisme yang masih dapat mengikuti medan adalah …",
+        [
+          "dipolar saja",
+          "ionik saja",
+          "ionik dan dipolar",
+          "elektronik saja",
+          "ketiganya"
+        ],
+        "D",
+        "<strong>Jawaban Benar: D.</strong> Dipol permanen hanya mampu mengikuti medan hingga frekuensi gelombang mikro ($\\sim 10^{10}\\ \\text{Hz}$) dan getaran ion hingga frekuensi inframerah ($\\sim 10^{13}\\ \\text{Hz}$). Pada frekuensi cahaya tampak ($\\sim 10^{15}\\ \\text{Hz}$), karena massa elektron sangat ringan, hanya awan elektron (<strong>polarisasi elektronik</strong>) yang masih sanggup berosilasi mengikuti medan listrik."
+      ],
+      [
+        2, "Kemampuan polarisasi dipolar",
+        "Polarizabilitas dipolar (orientasi) memenuhi $\\alpha_d = \\dfrac{p_0^{\\,2}}{3k_BT}$. Jika suhu mutlak dinaikkan menjadi 2 kali semula, $\\alpha_d$ menjadi …",
+        [
+          "$\\tfrac{1}{4}$ kali",
+          "$\\tfrac{1}{2}$ kali",
+          "tetap",
+          "$2$ kali",
+          "$4$ kali"
+        ],
+        "B",
+        "<strong>Jawaban Benar: B.</strong> Agitasi termal mengacak arah dipol permanen sehingga $\\alpha_d = \\dfrac{p_0^{\\,2}}{3k_BT} \\propto \\dfrac{1}{T}$. Jika suhu mutlak dijadikan $2T$, maka $\\alpha_d$ berkurang menjadi $\\tfrac{1}{2}$ kali semula."
+      ],
+      [
+        2, "Dispersi dipolar",
+        "Dalam model relaksasi Debye, $\\varepsilon(\\omega) = \\varepsilon_\\infty + \\dfrac{\\varepsilon_s - \\varepsilon_\\infty}{1 + i\\omega\\tau}$. Bagian imajiner $\\varepsilon''$ (rugi dielektrik) mencapai maksimum ketika …",
+        [
+          "$\\omega\\tau = 0$",
+          "$\\omega\\tau = 0{,}5$",
+          "$\\omega\\tau = 1$",
+          "$\\omega\\tau = 2$",
+          "$\\omega\\tau \\to \\infty$"
+        ],
+        "C",
+        "<strong>Jawaban Benar: C.</strong> Memisahkan bagian riil dan imajiner persamaan Debye menghasilkan $\\varepsilon''(\\omega) = (\\varepsilon_s - \\varepsilon_\\infty)\\dfrac{\\omega\\tau}{1 + (\\omega\\tau)^2}$. Dengan menurunkan terhadap $\\omega\\tau$ ($d\\varepsilon''/d(\\omega\\tau) = 0$), diperoleh puncak rugi dielektrik terjadi tepat pada $\\omega\\tau = 1$."
+      ],
+      [
+        2, "Dispersi dipolar",
+        "Gambar menunjukkan bagian riil konstanta dielektrik $\\varepsilon'$ terhadap $\\log\\omega$. Penurunan $\\varepsilon'$ yang ditandai 1, 2, dan 3 berturut-turut terjadi karena polarisasi … tidak lagi dapat mengikuti medan.",
+        [
+          "elektronik, ionik, dipolar",
+          "ionik, dipolar, elektronik",
+          "dipolar, ionik, elektronik",
+          "dipolar, elektronik, ionik",
+          "elektronik, dipolar, ionik"
+        ],
+        "C",
+        "<strong>Jawaban Benar: C.</strong> Seiring kenaikan frekuensi $\\omega$: (1) di daerah gelombang mikro, dipol permanen gagal berorientasi sehingga <strong>polarisasi dipolar</strong> gugur; (2) di daerah inframerah, ion-ion kisi tidak lagi mengikuti osilasi sehingga <strong>polarisasi ionik</strong> gugur; (3) di daerah ultraviolet, awan elektron mengalami dispersi sehingga <strong>polarisasi elektronik</strong> gugur.",
+        "epsw"
+      ],
+      [
+        2, "Polarisasi dipolar dalam padatan",
+        "Dibandingkan dalam cairan, polarisasi dipolar dalam padatan umumnya jauh lebih lemah atau lambat. Penyebabnya adalah …",
+        [
+          "molekul dalam padatan tidak memiliki momen dipol",
+          "rotasi dipol terhambat; dipol hanya dapat berpindah antara beberapa orientasi tertentu yang dipisahkan penghalang energi",
+          "medan lokal dalam padatan selalu nol",
+          "elektron dalam padatan tidak dapat bergeser",
+          "padatan selalu bersifat konduktor"
+        ],
+        "B",
+        "<strong>Jawaban Benar: B.</strong> Dalam fase padat, molekul atau ion terikat kuat dalam kisi kristal sehingga tidak bebas berotasi seperti dalam cairan. Perubahan arah dipol harus melompati potensial penghalang (<em>energy barrier</em>) antarorientasi kisi yang diperbolehkan, sehingga proses relaksasinya lambat."
+      ],
+      [
+        2, "Polarisasi ionik",
+        "Polarisasi ionik berasal dari pergeseran relatif ion positif dan negatif dalam kisi. Frekuensi resonansinya umumnya berada di daerah …",
+        [
+          "gelombang radio",
+          "inframerah",
+          "cahaya tampak",
+          "ultraviolet",
+          "sinar-X"
+        ],
+        "B",
+        "<strong>Jawaban Benar: B.</strong> Massa ion jauh lebih besar daripada massa elektron sehingga frekuensi alami getaran kisi optik (ion positif vs negatif) berada pada orde $10^{12}\\text{–}10^{13}\\ \\text{Hz}$, yang terletak di daerah spektrum <strong>inframerah</strong>."
+      ],
+      [
+        2, "Polarizabilitas elektronik",
+        "Pada frekuensi optik hanya polarisasi elektronik yang berperan, sehingga konstanta dielektrik frekuensi tinggi berkaitan dengan indeks bias $n$. Bahan dengan $n = 1{,}5$ memiliki $\\varepsilon_\\infty$ sebesar …",
+        [
+          "$1{,}22$",
+          "$1{,}5$",
+          "$2{,}25$",
+          "$3{,}0$",
+          "$4{,}5$"
+        ],
+        "C",
+        "<strong>Jawaban Benar: C.</strong> Untuk bahan non-magnetik ($\\mu_r \\approx 1$) pada frekuensi optik, hubungan Maxwell memberikan $\\varepsilon_\\infty = n^2$. Dengan $n = 1{,}5$, diperoleh $\\varepsilon_\\infty = (1{,}5)^2 = 2{,}25$."
+      ],
+      [
+        2, "Piezoelektrik",
+        "Syarat struktural agar suatu kristal dapat bersifat piezoelektrik adalah …",
+        [
+          "memiliki pusat simetri (sentrosimetris)",
+          "tidak memiliki pusat simetri (non-sentrosimetris)",
+          "berstruktur kubus sederhana",
+          "bersifat logam",
+          "memiliki momen magnet permanen"
+        ],
+        "B",
+        "<strong>Jawaban Benar: B.</strong> Efek piezoelektrik (munculnya polarisasi listrik akibat tegangan mekanik) hanya mungkin terjadi pada kristal yang <strong>tidak memiliki pusat inversi (non-sentrosimetris)</strong>. Jika kristal memiliki pusat simetri, pergeseran muatan positif dan negatif akibat regangan akan selalu saling meniadakan."
+      ],
+      [
+        2, "Feroelektrik",
+        "Pernyataan yang benar tentang bahan feroelektrik (misalnya $\\text{BaTiO}_3$) adalah …",
+        [
+          "tidak pernah memiliki polarisasi tanpa medan luar",
+          "memiliki polarisasi spontan yang dapat dibalik oleh medan listrik dan menunjukkan histeresis; di atas suhu Curie menjadi paraelektrik",
+          "polarisasinya hanya muncul ketika diberi tekanan mekanik",
+          "konstanta dielektriknya selalu bernilai 1",
+          "polarisasinya tidak bergantung pada suhu"
+        ],
+        "B",
+        "<strong>Jawaban Benar: B.</strong> Bahan feroelektrik memiliki momen dipol listrik spontan meskipun medan listrik luar nol, arah polarisasinya dapat dibalik dengan medan listrik luar (membentuk kurva histeresis $P\\text{–}E$), dan mengalami transisi fase menjadi <strong>paraelektrik</strong> ketika dipanaskan melampaui suhu Curie $T_C$."
+      ],
+      [
+        2, "Feroelektrik",
+        "Gambar menunjukkan kurva histeresis $P$–$E$ bahan feroelektrik. Titik yang menyatakan polarisasi remanen $P_r$ dan medan koersif $E_c$ berturut-turut adalah …",
+        [
+          "a dan b",
+          "b dan c",
+          "c dan a",
+          "a dan c",
+          "c dan b"
+        ],
+        "B",
+        "<strong>Jawaban Benar: B.</strong> Pada loop histeresis $P\\text{–}E$: titik <strong>b</strong> memotong sumbu vertikal $P$ saat medan luar $E = 0$ (polarisasi sisa atau <strong>polarisasi remanen $P_r$</strong>), sedangkan titik <strong>c</strong> memotong sumbu horizontal $E$ saat polarisasi $P = 0$ (medan balik yang dibutuhkan untuk menolkan polarisasi, yakni <strong>medan koersif $E_c$</strong>). Adapun titik <em>a</em> adalah polarisasi saturasi.",
+        "peloop"
+      ],
+      [
+        2, "Feroelektrik",
+        "Gambar menunjukkan konstanta dielektrik $\\varepsilon_r$ bahan feroelektrik terhadap suhu. Pernyataan yang tepat adalah …",
+        [
+          "puncak terjadi pada suhu Debye dan di atasnya bahan menjadi logam",
+          "puncak terjadi pada suhu Curie $T_C$; di atas $T_C$ bahan paraelektrik dan $\\varepsilon_r \\propto \\dfrac{1}{T-T_C}$",
+          "di bawah $T_C$ bahan kehilangan seluruh polarisasinya",
+          "di atas $T_C$, $\\varepsilon_r$ tidak bergantung pada suhu",
+          "puncak menunjukkan suhu leleh kristal"
+        ],
+        "B",
+        "<strong>Jawaban Benar: B.</strong> Pada transisi fase feroelektrik $\\rightarrow$ paraelektrik di suhu Curie $T_C$, konstanta dielektrik $\\varepsilon_r$ mengalami anomali puncak tajam, dan untuk daerah paraelektrik ($T > T_C$) mengikuti hukum Curie–Weiss: $\\varepsilon_r \\approx \\dfrac{C}{T - T_C}$.",
+        "epsT"
+      ],
+
+      // ==================== BAB 4: MAGNETISME DAN RESONANSI MAGNETIK (45 - 60) ====================
+      [
+        3, "Tinjauan formula dasar",
+        "Suatu bahan memiliki suseptibilitas magnetik $\\chi = 2\\times10^{-5}$. Permeabilitas relatifnya adalah …",
+        [
+          "$0{,}99998$",
+          "$1{,}00002$",
+          "$2\\times10^{-5}$",
+          "$1{,}2$",
+          "$3$"
+        ],
+        "B",
+        "<strong>Jawaban Benar: B.</strong> Hubungan antara permeabilitas magnetik relatif $\\mu_r$ dan suseptibilitas magnetik $\\chi$ adalah $\\mu_r = 1 + \\chi$. Maka $\\mu_r = 1 + 2\\times 10^{-5} = 1{,}00002$."
+      ],
+      [
+        3, "Kerentanan magnetik",
+        "Bahan yang memiliki suseptibilitas magnetik $\\chi$ kecil, bernilai negatif, dan hampir tidak bergantung suhu tergolong bahan …",
+        [
+          "diamagnetik",
+          "paramagnetik",
+          "feromagnetik",
+          "antiferomagnetik",
+          "ferimagnetik"
+        ],
+        "A",
+        "<strong>Jawaban Benar: A.</strong> Sifat khas bahan <strong>diamagnetik</strong> adalah memiliki suseptibilitas magnetik negatif yang sangat kecil ($\\chi \\sim -10^{-5}$), menginduksi medan yang melawan medan luar (hukum Lenz mikroskopik), dan hampir tidak bergantung pada suhu."
+      ],
+      [
+        3, "Klasifikasi bahan",
+        "Bahan yang atom-atomnya memiliki momen magnet permanen tetapi tidak saling berinteraksi, sehingga tanpa medan luar momennya berorientasi acak, digolongkan sebagai …",
+        [
+          "diamagnetik",
+          "feromagnetik",
+          "paramagnetik",
+          "antiferomagnetik",
+          "ferimagnetik"
+        ],
+        "C",
+        "<strong>Jawaban Benar: C.</strong> Dalam bahan <strong>paramagnetik</strong>, setiap atom memiliki momen dipol magnet permanen, tetapi interaksi pertukaran antarmomen dapat diabaikan sehingga fluktuasi termal membuatnya berorientasi acak saat $B = 0$ (magnetisasi neto nol)."
+      ],
+      [
+        3, "Klasifikasi bahan",
+        "Gambar (1)–(4) menunjukkan susunan momen magnet atom tanpa medan luar (di bawah suhu kritisnya masing-masing). Jenis bahan yang digambarkan berturut-turut adalah …",
+        [
+          "feromagnetik, antiferomagnetik, ferimagnetik, paramagnetik",
+          "paramagnetik, feromagnetik, antiferomagnetik, ferimagnetik",
+          "feromagnetik, ferimagnetik, antiferomagnetik, paramagnetik",
+          "antiferomagnetik, feromagnetik, paramagnetik, ferimagnetik",
+          "feromagnetik, antiferomagnetik, paramagnetik, ferimagnetik"
+        ],
+        "A",
+        "<strong>Jawaban Benar: A.</strong> Dari arah dan panjang panah momen magnet: (1) seluruh momen sejajar searah $\\rightarrow$ <strong>feromagnetik</strong>; (2) momen bertetangga berlawanan arah (antiparalel) dengan besar sama $\\rightarrow$ <strong>antiferomagnetik</strong>; (3) momen antiparalel namun besarnya berbeda sehingga tersisa magnetisasi neto $\\rightarrow$ <strong>ferimagnetik</strong>; (4) orientasi acak $\\rightarrow$ <strong>paramagnetik</strong>.",
+        "spins"
+      ],
+      [
+        3, "Kerentanan magnetik",
+        "Gambar menunjukkan $1/\\chi$ terhadap $T$ pada daerah suhu tinggi untuk tiga bahan. Garis 1, 2, dan 3 berturut-turut mewakili bahan …",
+        [
+          "feromagnetik, paramagnetik, antiferomagnetik",
+          "paramagnetik, feromagnetik, antiferomagnetik",
+          "paramagnetik, antiferomagnetik, feromagnetik",
+          "antiferomagnetik, feromagnetik, paramagnetik",
+          "antiferomagnetik, paramagnetik, feromagnetik"
+        ],
+        "B",
+        "<strong>Jawaban Benar: B.</strong> Berdasarkan hukum Curie–Weiss $\\chi = \\dfrac{C}{T - \\theta} \\Rightarrow \\dfrac{1}{\\chi} = \\dfrac{T - \\theta}{C}$: garis <strong>1</strong> memotong titik asal ($\\theta = 0$) untuk <strong>paramagnetik</strong>; garis <strong>2</strong> memotong sumbu-$T$ di $+\\theta$ untuk <strong>feromagnetik</strong>; dan garis <strong>3</strong> berekstrapolasi memotong sumbu-$T$ di $-\\theta$ untuk <strong>antiferomagnetik</strong>.",
+        "invchi"
+      ],
+      [
+        3, "Diamagnetisme Langevin",
+        "Suseptibilitas diamagnetik Langevin: $\\chi = -\\dfrac{\\mu_0 N Z e^2}{6m}\\langle r^2\\rangle$. Jika rata-rata kuadrat jari-jari orbit $\\langle r^2\\rangle$ menjadi 2 kali, besar $|\\chi|$ menjadi …",
+        [
+          "$\\tfrac{1}{2}$ kali",
+          "tetap",
+          "$\\sqrt{2}$ kali",
+          "$2$ kali",
+          "$4$ kali"
+        ],
+        "D",
+        "<strong>Jawaban Benar: D.</strong> Dari rumus diamagnetisme Langevin, $|\\chi|$ berbanding lurus secara linear dengan rata-rata kuadrat jari-jari orbit elektron $\\langle r^2\\rangle$. Jika $\\langle r^2\\rangle$ menjadi 2 kali semula, maka $|\\chi|$ juga menjadi <strong>2 kali</strong> semula."
+      ],
+      [
+        3, "Paramagnetisme",
+        "Bahan paramagnetik mengikuti hukum Curie $\\chi = \\dfrac{C}{T}$. Jika suhunya dinaikkan dari $100\\ \\text{K}$ menjadi $300\\ \\text{K}$, suseptibilitasnya menjadi …",
+        [
+          "$9$ kali",
+          "$3$ kali",
+          "tetap",
+          "$\\tfrac{1}{3}$ kali",
+          "$\\tfrac{1}{9}$ kali"
+        ],
+        "D",
+        "<strong>Jawaban Benar: D.</strong> Sesuai hukum Curie, $\\chi \\propto \\dfrac{1}{T}$. Ketika suhu dinaikkan 3 kali lipat dari $100\\ \\text{K}$ ke $300\\ \\text{K}$, suseptibilitas magnetiknya turun menjadi $\\dfrac{100}{300} = \\tfrac{1}{3}$ kali semula."
+      ],
+      [
+        3, "Magnetisme dalam logam",
+        "Paramagnetisme Pauli pada logam hampir tidak bergantung suhu karena …",
+        [
+          "semua elektron konduksi dapat membalik spinnya",
+          "hanya elektron di sekitar energi Fermi yang dapat membalik spin searah medan",
+          "elektron konduksi tidak memiliki spin",
+          "inti atom mendominasi magnetisasi",
+          "logam tidak memiliki elektron bebas"
+        ],
+        "B",
+        "<strong>Jawaban Benar: B.</strong> Akibat prinsip larangan Pauli pada gas elektron terdegenerasi, tingkat-tingkat energi jauh di bawah $E_F$ sudah terisi penuh oleh pasangan spin $\\uparrow\\downarrow$. Hanya elektron dalam pita sempit selebar $\\sim \\mu_B B$ di sekitar energi Fermi $E_F$ yang memiliki keadaan kosong untuk membalikkan spinnya sejajar medan magnet."
+      ],
+      [
+        3, "Magnetisme dalam logam",
+        "Gambar menunjukkan kerapatan keadaan elektron konduksi spin ↑ (sejajar $\\mathbf{B}$) dan spin ↓ pada logam dalam medan magnet $B$. Kedua sub-pita bergeser $\\mp\\mu_B B$ dan terisi hingga $E_F$ yang sama. Daerah berwarna jingga menyatakan …",
+        [
+          "seluruh elektron konduksi yang menyumbang magnetisasi",
+          "elektron di sekitar $E_F$ yang berpindah ke spin sejajar medan; jumlahnya $\\propto g(E_F)\\,\\mu_B B$, sehingga $\\chi$ Pauli hampir tidak bergantung suhu",
+          "elektron inti atom yang terpolarisasi",
+          "elektron yang tereksitasi termal sebanyak $\\propto k_BT$",
+          "hole pada pita valensi"
+        ],
+        "B",
+        "<strong>Jawaban Benar: B.</strong> Pita jingga di sekitar $E_F$ pada sub-pita spin $\\uparrow$ menunjukkan kelebihan jumlah elektron ber-spin sejajar $\\mathbf{B}$ yang berpindah dari sub-pita spin $\\downarrow$. Luas daerah ini sebanding dengan $g(E_F)\\mu_B B$, menghasilkan suseptibilitas Pauli $\\chi_P = \\mu_0 \\mu_B^2 g(E_F)$ yang konstan terhadap suhu.",
+        "pauli"
+      ],
+      [
+        3, "Feromagnetisme pada insulator",
+        "Dalam teori medan molekuler Weiss, suseptibilitas bahan feromagnetik di atas suhu Curie $T_C$ mengikuti …",
+        [
+          "$\\chi = \\dfrac{C}{T}$",
+          "$\\chi = \\dfrac{C}{T - T_C}$, yaitu hukum Curie–Weiss",
+          "$\\chi = C\\,T$",
+          "$\\chi$ bernilai negatif konstan",
+          "$\\chi = C\\,\\exp\\!\\left(-\\dfrac{T_C}{T}\\right)$"
+        ],
+        "B",
+        "<strong>Jawaban Benar: B.</strong> Pada suhu $T > T_C$, keteraturan feromagnetik menghilang akibat energi termal sehingga bahan bersifat paramagnetik dengan interaksi medan molekuler Weiss, yang memenuhi <strong>hukum Curie–Weiss</strong>: $\\chi = \\dfrac{C}{T - T_C}$."
+      ],
+      [
+        3, "Antiferomagnetisme",
+        "Ciri yang benar dari bahan antiferomagnetik adalah …",
+        [
+          "momen-momen sejajar searah sehingga magnetisasinya besar",
+          "momen tetangga antiparalel sama besar sehingga magnetisasi neto nol, dan suseptibilitas mencapai puncak pada suhu Néel $T_N$",
+          "atom-atomnya tidak memiliki momen magnet",
+          "suseptibilitasnya selalu negatif",
+          "magnetisasinya tidak bergantung pada suhu"
+        ],
+        "B",
+        "<strong>Jawaban Benar: B.</strong> Pada bahan antiferomagnetik (seperti MnO atau NiO), interaksi pertukaran negatif menyusun momen-momen tetangga secara antiparalel dengan besar yang sama persis sehingga magnetisasi totalnya nol di bawah suhu kritis yang disebut <strong>suhu Néel ($T_N$)</strong>, tempat kurva $\\chi(T)$ mencapai titik puncak."
+      ],
+      [
+        3, "Ferimagnetisme",
+        "Ferit seperti $\\text{Fe}_3\\text{O}_4$ memiliki magnetisasi spontan neto walaupun momen kedua subkisinya antiparalel. Hal ini karena …",
+        [
+          "momen kedua subkisi sama besar",
+          "momen kedua subkisi tidak sama besar sehingga tidak saling meniadakan",
+          "tidak ada interaksi pertukaran antarion",
+          "elektronnya bebas seperti pada logam",
+          "suhu Curie-nya nol"
+        ],
+        "B",
+        "<strong>Jawaban Benar: B.</strong> Pada bahan ferimagnetik (ferit), subkisi magnetik A dan B memang berorientasi antiparalel, tetapi magnitudo momen magnet kedua subkisi tersebut <strong>tidak sama besar</strong> (akibat perbedaan jumlah ion atau jenis ion pada situs tetrahedral dan oktahedral), sehingga menyisakan magnetisasi spontan neto."
+      ],
+      [
+        3, "Feromagnetisme dalam logam",
+        "Momen magnet per atom besi $(\\approx 2{,}2\\,\\mu_B)$ bukan bilangan bulat. Hal ini paling tepat dijelaskan oleh …",
+        [
+          "model ion terlokalisasi murni",
+          "diamagnetisme Langevin",
+          "model pita (elektron itinerant): pita $d$ terbelah menjadi sub-pita spin $\\uparrow$ dan spin $\\downarrow$ yang terisi tidak seimbang",
+          "hukum Curie",
+          "efek Hall"
+        ],
+        "C",
+        "<strong>Jawaban Benar: C.</strong> Dalam logam transisi feromagnetik seperti Fe, Co, dan Ni, elektron $3d$ bersifat itinerant (berpita) dan mengalami pembelahan pertukaran (<em>exchange splitting</em> Stoner) menjadi sub-pita spin $\\uparrow$ dan spin $\\downarrow$. Karena pengisian sub-pita kontinu mengikuti tingkat Fermi $E_F$, selisih elektron spin $\\uparrow$ dan $\\downarrow$ per atom dapat bernilai pecahan (misalnya $2{,}2\\,\\mu_B$ pada Fe)."
+      ],
+      [
+        3, "Domain feromagnetik",
+        "Bahan feromagnetik terbagi menjadi domain-domain magnetik terutama untuk …",
+        [
+          "meningkatkan energi magnetostatik",
+          "meminimalkan energi total, terutama energi magnetostatik (medan bocor) bahan",
+          "menghilangkan interaksi pertukaran",
+          "mengubah bahan menjadi paramagnetik",
+          "menaikkan suhu Curie"
+        ],
+        "B",
+        "<strong>Jawaban Benar: B.</strong> Satu kristal feromagnetik berdomain tunggal menghasilkan medan demagnetisasi eksternal yang besar dengan energi magnetostatik yang sangat tinggi. Pembentukan domain-domain dengan arah magnetisasi berbeda-beda secara drastis menekan medan bocor luar dan <strong>meminimalkan energi total</strong> kristal."
+      ],
+      [
+        3, "Domain feromagnetik",
+        "Gambar menunjukkan tiga konfigurasi domain dalam kristal feromagnetik (garis putus-putus = medan bocor). Konfigurasi dengan energi magnetostatik paling kecil adalah …",
+        [
+          "(1), karena hanya terdiri atas satu domain",
+          "(2), karena terdapat dua domain antiparalel",
+          "(3), karena domain penutup membuat fluks magnet tertutup di dalam bahan",
+          "(1) dan (2) sama kecilnya",
+          "ketiganya sama besar"
+        ],
+        "C",
+        "<strong>Jawaban Benar: C.</strong> Pada konfigurasi <strong>(3)</strong>, terbentuk domain-domain segitiga di ujung kristal (<em>closure domains</em> / domain penutup) yang membelokkan garis fluks magnetik agar berputar tertutup seluruhnya di dalam bahan tanpa bocor ke udara luar, sehingga energi magnetostatiknya mendekati nol.",
+        "domain"
+      ],
+      [
+        3, "Domain feromagnetik",
+        "Gambar menunjukkan kurva histeresis $B$–$H$ dua bahan feromagnetik, A dan B. Pemilihan bahan yang tepat adalah …",
+        [
+          "A untuk magnet permanen, B untuk inti transformator",
+          "B untuk magnet permanen, A untuk inti transformator",
+          "keduanya cocok untuk magnet permanen",
+          "keduanya cocok untuk inti transformator",
+          "A dan B sama-sama bahan paramagnetik"
+        ],
+        "B",
+        "<strong>Jawaban Benar: B.</strong> Kurva <strong>A</strong> yang sempit (medan koersif $H_c$ kecil, rugi histeresis per siklus sangat kecil) adalah ciri <em>magnet lunak</em> (soft magnet) yang ideal untuk <strong>inti transformator</strong>. Sebaliknya, kurva <strong>B</strong> yang lebar ($H_c$ dan remanensi $B_r$ besar, sulit didemagnetisasi) adalah ciri <em>magnet keras</em> (hard magnet) yang ideal untuk <strong>magnet permanen</strong>.",
+        "bh"
+      ]
+    ];
+
+    const HURUF = ["A", "B", "C", "D", "E"];
+    let activeBab = "all";
+    let searchQuery = "";
+
+    const container = document.getElementById("questionsContainer");
+    const emptyState = document.getElementById("emptyState");
+    const jumpGrid = document.getElementById("jumpGrid");
+    const visibleCountLabel = document.getElementById("visibleCountLabel");
+
+    // Fungsi merender seluruh kartu soal sesuai filter
+    function renderQuestions() {
+      const qLower = searchQuery.trim().toLowerCase();
+      let html = "";
+      let visibleCount = 0;
+
+      SOAL_DATA.forEach((item, idx) => {
+        const no = idx + 1;
+        const [babIdx, topik, soalHtml, opsiList, kunci, pembahasanHtml, figKey] = item;
+
+        // Filter Bab
+        if (activeBab !== "all" && String(babIdx) !== activeBab) return;
+
+        // Filter Pencarian Teks
+        if (qLower) {
+          const searchableText = [
+            "soal " + no,
+            BAB[babIdx],
+            topik,
+            soalHtml.replace(/<[^>]+>/g, ""),
+            opsiList.join(" ").replace(/<[^>]+>/g, ""),
+            pembahasanHtml.replace(/<[^>]+>/g, "")
+          ].join(" ").toLowerCase();
+          if (!searchableText.includes(qLower)) return;
+        }
+
+        visibleCount++;
+        const kunciIdx = HURUF.indexOf(kunci);
+
+        // Render Opsi A - E
+        const opsiHtml = opsiList.map((optText, oIdx) => {
+          const isCorrect = oIdx === kunciIdx;
+          if (isCorrect) {
+            return `
+              <div class="flex items-start justify-between gap-3 p-3.5 rounded-xl border-2 border-emerald-500 bg-emerald-50/90 text-[#0f1b33] shadow-xs transition">
+                <div class="flex items-start gap-3 min-w-0">
+                  <span class="flex-none w-7 h-7 rounded-full bg-emerald-600 text-white font-bold text-xs flex items-center justify-center mt-0.5 shadow-xs">
+                    ${HURUF[oIdx]}
+                  </span>
+                  <div class="text-sm sm:text-[15.5px] font-semibold leading-relaxed pt-0.5 overflow-x-auto">
+                    ${optText}
+                  </div>
+                </div>
+                <span class="flex-none inline-flex items-center gap-1 text-xs font-bold text-emerald-800 bg-emerald-200/80 border border-emerald-300 px-2.5 py-1 rounded-full whitespace-nowrap">
+                  <svg class="w-3.5 h-3.5 text-emerald-700" fill="none" stroke="currentColor" stroke-width="2.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+                  </svg>
+                  Jawaban Benar
+                </span>
+              </div>
+            `;
+          } else {
+            return `
+              <div class="flex items-start gap-3 p-3 rounded-xl border border-[#dbe3f0] bg-white/80 text-[#334155]">
+                <span class="flex-none w-7 h-7 rounded-full bg-[#e8f0ff] text-[#0b3d91] font-bold text-xs flex items-center justify-center mt-0.5">
+                  ${HURUF[oIdx]}
+                </span>
+                <div class="text-sm sm:text-[15px] leading-relaxed pt-0.5 overflow-x-auto">
+                  ${optText}
+                </div>
+              </div>
+            `;
+          }
+        }).join("");
+
+        // Render Gambar jika ada
+        const figHtml = figKey && FIG[figKey] ? `
+          <figure class="my-4 border border-[#dbe3f0] rounded-xl p-3.5 bg-[#fbfdff]">
+            ${FIG[figKey]}
+            <figcaption class="text-center text-xs text-[#5a6a85] mt-2 font-medium">
+              Ilustrasi Soal Nomor ${no}
+            </figcaption>
+          </figure>
+        ` : "";
+
+        // Kartu Soal Lengkap
+        html += `
+          <article id="soal-${no}" class="scroll-mt-32 bg-white border border-[#dbe3f0] rounded-2xl p-5 sm:p-7 shadow-[0_2px_12px_-4px_rgba(11,61,145,0.08)] hover:border-[#b6cdf7] transition">
+            <!-- Header Kartu -->
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-4 border-b border-[#eef2f9]">
+              <div class="flex items-center gap-2">
+                <span class="inline-flex items-center px-3 py-1 rounded-lg bg-[#0b3d91] text-white text-xs sm:text-sm font-extrabold tracking-wide">
+                  SOAL ${no} / 60
+                </span>
+                <span class="inline-flex items-center px-3 py-1 rounded-full bg-[#e8f0ff] text-[#0b3d91] text-xs sm:text-sm font-semibold">
+                  ${topik}
+                </span>
+              </div>
+              <span class="text-xs font-semibold text-[#5a6a85]">
+                Bab ${babIdx + 1} · ${BAB[babIdx]}
+              </span>
+            </div>
+
+            <!-- Teks Pertanyaan -->
+            <div class="text-base sm:text-[17.5px] font-semibold text-[#0f1b33] leading-relaxed mb-4">
+              ${soalHtml}
+            </div>
+
+            <!-- Gambar Soal (jika tersedia) -->
+            ${figHtml}
+
+            <!-- Pilihan Jawaban A - E -->
+            <div class="space-y-2.5 mt-4">
+              ${opsiHtml}
+            </div>
+
+            <!-- Kotak Pembahasan Tepat di Bawah Pilihan -->
+            <div class="mt-5 rounded-xl border border-[#b8d4ff] bg-gradient-to-br from-[#f0f6ff] to-[#f8fbff] p-4 sm:p-5">
+              <div class="flex items-center gap-2 text-xs sm:text-sm font-extrabold uppercase tracking-wider text-[#0b3d91] mb-1.5">
+                <svg class="w-4 h-4 text-[#1e5fd0]" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+                </svg>
+                <span>Pembahasan Soal ${no}</span>
+              </div>
+              <div class="text-sm sm:text-[15.5px] text-[#1e293b] leading-relaxed">
+                ${pembahasanHtml}
+              </div>
+            </div>
+          </article>
+        `;
+      });
+
+      container.innerHTML = html;
+      visibleCountLabel.textContent = `Menampilkan ${visibleCount} dari ${SOAL_DATA.length} soal`;
+
+      if (visibleCount === 0) {
+        emptyState.classList.remove("hidden");
+      } else {
+        emptyState.classList.add("hidden");
+      }
+
+      // Render persamaan matematika dengan KaTeX setelah DOM diperbarui
+      if (typeof renderMathInElement === "function") {
+        renderMathInElement(container, {
+          delimiters: [
+            { left: "$$", right: "$$", display: true },
+            { left: "$", right: "$", display: false }
+          ],
+          throwOnError: false
+        });
+      }
+    }
+
+    // Membangun grid tombol lompat nomor 1 - 60
+    function buildJumpGrid() {
+      jumpGrid.innerHTML = SOAL_DATA.map((item, idx) => {
+        const no = idx + 1;
+        return `
+          <button type="button" data-jump="${no}"
+            class="h-8 rounded-lg border border-[#dbe3f0] bg-[#fbfcff] hover:bg-[#1e5fd0] hover:text-white hover:border-[#1e5fd0] text-xs font-bold text-[#0f1b33] transition">
+            ${no}
+          </button>
+        `;
+      }).join("");
+    }
+
+    // Event Listener Filter Bab
+    document.querySelectorAll(".bab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".bab-btn").forEach(b => {
+          b.classList.remove("active", "bg-[#1e5fd0]", "text-white", "shadow-sm");
+          b.classList.add("bg-[#f4f7fc]", "text-[#0f1b33]", "border", "border-[#dbe3f0]");
+        });
+        btn.classList.add("active", "bg-[#1e5fd0]", "text-white", "shadow-sm");
+        btn.classList.remove("bg-[#f4f7fc]", "text-[#0f1b33]", "border", "border-[#dbe3f0]");
+        activeBab = btn.dataset.bab;
+        renderQuestions();
+      });
+    });
+
+    // Event Listener Pencarian
+    const searchInput = document.getElementById("searchInput");
+    searchInput.addEventListener("input", (e) => {
+      searchQuery = e.target.value;
+      renderQuestions();
+    });
+
+    // Reset Filter
+    document.getElementById("resetFilterBtn").addEventListener("click", () => {
+      searchQuery = "";
+      searchInput.value = "";
+      activeBab = "all";
+      document.querySelector('.bab-btn[data-bab="all"]').click();
+    });
+
+    // Toggle Panel Lompat Nomor
+    const toggleJumpBtn = document.getElementById("toggleJumpBtn");
+    const jumpPanel = document.getElementById("jumpPanel");
+    const jumpChevron = document.getElementById("jumpChevron");
+    toggleJumpBtn.addEventListener("click", () => {
+      jumpPanel.classList.toggle("hidden");
+      jumpChevron.classList.toggle("rotate-180");
+    });
+
+    // Klik Nomor Lompat
+    jumpGrid.addEventListener("click", (e) => {
+      const btn = e.target.closest("button[data-jump]");
+      if (!btn) return;
+      const no = btn.dataset.jump;
+      // Jika sedang terfilter bab/pencarian sehingga soal tidak tampak, reset filter dulu
+      if (!document.getElementById("soal-" + no)) {
+        searchQuery = "";
+        searchInput.value = "";
+        activeBab = "all";
+        document.querySelector('.bab-btn[data-bab="all"]').click();
+      }
+      const targetEl = document.getElementById("soal-" + no);
+      if (targetEl) {
+        targetEl.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    });
+
+    // Tombol Scroll ke Atas
+    const scrollTopBtn = document.getElementById("scrollTopBtn");
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 450) {
+        scrollTopBtn.classList.remove("hidden");
+        scrollTopBtn.classList.add("flex");
+      } else {
+        scrollTopBtn.classList.add("hidden");
+        scrollTopBtn.classList.remove("flex");
+      }
+    });
+    scrollTopBtn.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    // Inisialisasi saat halaman siap
+    document.addEventListener("DOMContentLoaded", () => {
+      buildJumpGrid();
+      renderQuestions();
+    });
+  </script>
+</body>
+</html>
